@@ -1,0 +1,1288 @@
+{
+ "generated": "2026-10-13 21:11",
+ "races": [
+  {
+   "id": "202608040609",
+   "date": "2026-10-17",
+   "course": "京都",
+   "no": 9,
+   "name": "もみじS",
+   "start": "14:15",
+   "surface": "芝",
+   "distance": 1400,
+   "field": 14,
+   "predicted_at": "2026-10-13 21:11",
+   "horses": [
+    {
+     "number": null,
+     "name": "ユウライクスター",
+     "mark": "◎",
+     "ai_win_prob": 0.2091,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "グランオギュール",
+     "mark": "○",
+     "ai_win_prob": 0.1583,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "カレンハウ",
+     "mark": "▲",
+     "ai_win_prob": 0.1353,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "アンムート",
+     "mark": "△",
+     "ai_win_prob": 0.1316,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "ボーデコール",
+     "mark": "△",
+     "ai_win_prob": 0.105,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "ロンドンガーズ",
+     "mark": "",
+     "ai_win_prob": 0.058,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "メモリーブック",
+     "mark": "",
+     "ai_win_prob": 0.05,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "ノヴァーリス",
+     "mark": "",
+     "ai_win_prob": 0.0428,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "リエーヴェ",
+     "mark": "",
+     "ai_win_prob": 0.0346,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "セタキト",
+     "mark": "",
+     "ai_win_prob": 0.0266,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "ラヴィサンエール",
+     "mark": "",
+     "ai_win_prob": 0.0235,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "リュウトウコヤク",
+     "mark": "",
+     "ai_win_prob": 0.0145,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "トワイライトローズ",
+     "mark": "",
+     "ai_win_prob": 0.0089,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "トムキャット",
+     "mark": "",
+     "ai_win_prob": 0.0017,
+     "value_pick": false
+    }
+   ],
+   "tickets": []
+  },
+  {
+   "id": "202608040610",
+   "date": "2026-10-17",
+   "course": "京都",
+   "no": 10,
+   "name": "清滝特別",
+   "start": "14:50",
+   "surface": "芝",
+   "distance": 2200,
+   "field": 12,
+   "predicted_at": "2026-10-13 21:11",
+   "horses": [
+    {
+     "number": null,
+     "name": "エースフライト",
+     "mark": "◎",
+     "ai_win_prob": 0.2384,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "チェルヴァーラ",
+     "mark": "○",
+     "ai_win_prob": 0.2194,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "トリニティ",
+     "mark": "▲",
+     "ai_win_prob": 0.2174,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "セイキュート",
+     "mark": "△",
+     "ai_win_prob": 0.0766,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "メイショウナルカミ",
+     "mark": "△",
+     "ai_win_prob": 0.0655,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "ドゥラエテルノ",
+     "mark": "",
+     "ai_win_prob": 0.0612,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "エイシンビーコン",
+     "mark": "",
+     "ai_win_prob": 0.0484,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "エアビッグマム",
+     "mark": "",
+     "ai_win_prob": 0.0397,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "アメジストブラック",
+     "mark": "",
+     "ai_win_prob": 0.0177,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "アットアブラスト",
+     "mark": "",
+     "ai_win_prob": 0.0071,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "アルベリック",
+     "mark": "",
+     "ai_win_prob": 0.0063,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "ヨシヒロ",
+     "mark": "",
+     "ai_win_prob": 0.0023,
+     "value_pick": false
+    }
+   ],
+   "tickets": []
+  },
+  {
+   "id": "202608040611",
+   "date": "2026-10-17",
+   "course": "京都",
+   "no": 11,
+   "name": "トルマリンS",
+   "start": "15:30",
+   "surface": "ダート",
+   "distance": 1800,
+   "field": 15,
+   "predicted_at": "2026-10-13 21:11",
+   "horses": [
+    {
+     "number": null,
+     "name": "ジューンエオス",
+     "mark": "◎",
+     "ai_win_prob": 0.1932,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "メイショウコマチ",
+     "mark": "○",
+     "ai_win_prob": 0.1346,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "エアトベーレ",
+     "mark": "▲",
+     "ai_win_prob": 0.1204,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "マジックローズ",
+     "mark": "△",
+     "ai_win_prob": 0.1082,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "キャットテイル",
+     "mark": "△",
+     "ai_win_prob": 0.1016,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "プリンセッサ",
+     "mark": "",
+     "ai_win_prob": 0.0857,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "エリカサファイア",
+     "mark": "",
+     "ai_win_prob": 0.0644,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "エルフストラック",
+     "mark": "",
+     "ai_win_prob": 0.0557,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "スマートケープ",
+     "mark": "",
+     "ai_win_prob": 0.0391,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "エンセリオ",
+     "mark": "",
+     "ai_win_prob": 0.0338,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "コンドゥイア",
+     "mark": "",
+     "ai_win_prob": 0.0201,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "モモンウールー",
+     "mark": "",
+     "ai_win_prob": 0.0177,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "ウィンターダフネ",
+     "mark": "",
+     "ai_win_prob": 0.0116,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "メイショウオーロラ",
+     "mark": "",
+     "ai_win_prob": 0.0098,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "サイモンブーケ",
+     "mark": "",
+     "ai_win_prob": 0.004,
+     "value_pick": false
+    }
+   ],
+   "tickets": []
+  },
+  {
+   "id": "202604040109",
+   "date": "2026-10-17",
+   "course": "新潟",
+   "no": 9,
+   "name": "岩船特別",
+   "start": "14:05",
+   "surface": "芝",
+   "distance": 2200,
+   "field": 34,
+   "predicted_at": "2026-10-13 21:11",
+   "horses": [
+    {
+     "number": null,
+     "name": "エルナト",
+     "mark": "◎",
+     "ai_win_prob": 0.1334,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "コスモナエマ",
+     "mark": "○",
+     "ai_win_prob": 0.0802,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "ディアアズール",
+     "mark": "▲",
+     "ai_win_prob": 0.0739,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "ショウグンマサムネ",
+     "mark": "△",
+     "ai_win_prob": 0.0644,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "ウインリュクス",
+     "mark": "△",
+     "ai_win_prob": 0.0636,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "フィニステーレ",
+     "mark": "",
+     "ai_win_prob": 0.0596,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "パンキー",
+     "mark": "",
+     "ai_win_prob": 0.0553,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "ロザーンジュ",
+     "mark": "",
+     "ai_win_prob": 0.0486,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "ダイヤモンドパレス",
+     "mark": "",
+     "ai_win_prob": 0.0387,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "マイファミリー",
+     "mark": "",
+     "ai_win_prob": 0.0366,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "ヴィジョンメーカー",
+     "mark": "",
+     "ai_win_prob": 0.035,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "タガノアルトゥーラ",
+     "mark": "",
+     "ai_win_prob": 0.0285,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "インテンスゲイズ",
+     "mark": "",
+     "ai_win_prob": 0.0231,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "マーゴットレジーナ",
+     "mark": "",
+     "ai_win_prob": 0.0208,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "サイモンシャリオ",
+     "mark": "",
+     "ai_win_prob": 0.0208,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "マイネルモメンタム",
+     "mark": "",
+     "ai_win_prob": 0.0201,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "テイキットイージー",
+     "mark": "",
+     "ai_win_prob": 0.0197,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "ブルージャイアント",
+     "mark": "",
+     "ai_win_prob": 0.0195,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "オービタルピリオド",
+     "mark": "",
+     "ai_win_prob": 0.0181,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "コスモエルヴァル",
+     "mark": "",
+     "ai_win_prob": 0.0171,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "イリュストル",
+     "mark": "",
+     "ai_win_prob": 0.0144,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "マイネルクオリア",
+     "mark": "",
+     "ai_win_prob": 0.014,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "カリドーラ",
+     "mark": "",
+     "ai_win_prob": 0.0131,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "インドミタビリティ",
+     "mark": "",
+     "ai_win_prob": 0.0129,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "スクランプシャス",
+     "mark": "",
+     "ai_win_prob": 0.0127,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "ムーンストラック",
+     "mark": "",
+     "ai_win_prob": 0.0123,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "メイショウキンタイ",
+     "mark": "",
+     "ai_win_prob": 0.0086,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "リリエンフェルト",
+     "mark": "",
+     "ai_win_prob": 0.0075,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "エイズルブルーム",
+     "mark": "",
+     "ai_win_prob": 0.0066,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "タイキアロハ",
+     "mark": "",
+     "ai_win_prob": 0.0062,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "リアルショット",
+     "mark": "",
+     "ai_win_prob": 0.0051,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "マイネルビスマルク",
+     "mark": "",
+     "ai_win_prob": 0.0037,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "コスモグラニット",
+     "mark": "",
+     "ai_win_prob": 0.0035,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "エリカリーシャン",
+     "mark": "",
+     "ai_win_prob": 0.0023,
+     "value_pick": false
+    }
+   ],
+   "tickets": []
+  },
+  {
+   "id": "202604040110",
+   "date": "2026-10-17",
+   "course": "新潟",
+   "no": 10,
+   "name": "妙高特別",
+   "start": "14:40",
+   "surface": "ダート",
+   "distance": 1200,
+   "field": 23,
+   "predicted_at": "2026-10-13 21:11",
+   "horses": [
+    {
+     "number": null,
+     "name": "ロイヤルスパイア",
+     "mark": "◎",
+     "ai_win_prob": 0.1118,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "シルフズミスチーフ",
+     "mark": "○",
+     "ai_win_prob": 0.1061,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "ルイステソーロ",
+     "mark": "▲",
+     "ai_win_prob": 0.0944,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "リッキースタイル",
+     "mark": "△",
+     "ai_win_prob": 0.0882,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "ダノンモンテローザ",
+     "mark": "△",
+     "ai_win_prob": 0.0791,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "ジャンシ",
+     "mark": "",
+     "ai_win_prob": 0.0714,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "モリノレッドスター",
+     "mark": "",
+     "ai_win_prob": 0.0571,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "レジーナローズ",
+     "mark": "",
+     "ai_win_prob": 0.0458,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "エスカレイト",
+     "mark": "",
+     "ai_win_prob": 0.0385,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "キャリーグレイス",
+     "mark": "",
+     "ai_win_prob": 0.0339,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "ヴェントインコーダ",
+     "mark": "",
+     "ai_win_prob": 0.0322,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "ランスオブセヘル",
+     "mark": "",
+     "ai_win_prob": 0.0304,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "レッドセニョール",
+     "mark": "",
+     "ai_win_prob": 0.0301,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "ヒラボクカレラ",
+     "mark": "",
+     "ai_win_prob": 0.0275,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "ダズリングダンス",
+     "mark": "",
+     "ai_win_prob": 0.0233,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "レイワサンサン",
+     "mark": "",
+     "ai_win_prob": 0.0208,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "ディーエスショウマ",
+     "mark": "",
+     "ai_win_prob": 0.0206,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "メッエフアパラ",
+     "mark": "",
+     "ai_win_prob": 0.0189,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "スーパーバイザー",
+     "mark": "",
+     "ai_win_prob": 0.0184,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "ミスエル",
+     "mark": "",
+     "ai_win_prob": 0.0164,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "インフローレ",
+     "mark": "",
+     "ai_win_prob": 0.0162,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "ケンキョ",
+     "mark": "",
+     "ai_win_prob": 0.0118,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "ラヴァグロウ",
+     "mark": "",
+     "ai_win_prob": 0.0073,
+     "value_pick": false
+    }
+   ],
+   "tickets": []
+  },
+  {
+   "id": "202604040111",
+   "date": "2026-10-17",
+   "course": "新潟",
+   "no": 11,
+   "name": "北陸S",
+   "start": "15:15",
+   "surface": "芝",
+   "distance": 1200,
+   "field": 24,
+   "predicted_at": "2026-10-13 21:11",
+   "horses": [
+    {
+     "number": null,
+     "name": "サトノワーグナー",
+     "mark": "◎",
+     "ai_win_prob": 0.1477,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "ハッピーエンジェル",
+     "mark": "○",
+     "ai_win_prob": 0.1077,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "トーラスシャイン",
+     "mark": "▲",
+     "ai_win_prob": 0.0724,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "エコロジーク",
+     "mark": "△",
+     "ai_win_prob": 0.0708,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "スティールブルー",
+     "mark": "△",
+     "ai_win_prob": 0.059,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "ブラックケリー",
+     "mark": "",
+     "ai_win_prob": 0.0536,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "アスミル",
+     "mark": "",
+     "ai_win_prob": 0.0472,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "ポッドロワール",
+     "mark": "",
+     "ai_win_prob": 0.0463,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "モーデン",
+     "mark": "",
+     "ai_win_prob": 0.0415,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "ベイビーキッス",
+     "mark": "",
+     "ai_win_prob": 0.0406,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "シカゴスティング",
+     "mark": "",
+     "ai_win_prob": 0.0353,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "ミルテンベルク",
+     "mark": "",
+     "ai_win_prob": 0.0344,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "カウンターセブン",
+     "mark": "",
+     "ai_win_prob": 0.0339,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "メイショウセイロウ",
+     "mark": "",
+     "ai_win_prob": 0.0313,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "メイショウピース",
+     "mark": "",
+     "ai_win_prob": 0.0299,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "ロードマイライフ",
+     "mark": "",
+     "ai_win_prob": 0.0264,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "コト",
+     "mark": "",
+     "ai_win_prob": 0.0254,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "アタリダイキチ",
+     "mark": "",
+     "ai_win_prob": 0.0204,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "ヴェサリウス",
+     "mark": "",
+     "ai_win_prob": 0.0178,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "ダークエクリプス",
+     "mark": "",
+     "ai_win_prob": 0.0165,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "ウナギノボリ",
+     "mark": "",
+     "ai_win_prob": 0.0139,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "アイルシャイン",
+     "mark": "",
+     "ai_win_prob": 0.0136,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "ハートホイップ",
+     "mark": "",
+     "ai_win_prob": 0.0098,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "コスモアディラート",
+     "mark": "",
+     "ai_win_prob": 0.0045,
+     "value_pick": false
+    }
+   ],
+   "tickets": []
+  },
+  {
+   "id": "202605040609",
+   "date": "2026-10-17",
+   "course": "東京",
+   "no": 9,
+   "name": "アイビーS",
+   "start": "14:25",
+   "surface": "芝",
+   "distance": 1800,
+   "field": 13,
+   "predicted_at": "2026-10-13 21:11",
+   "horses": [
+    {
+     "number": null,
+     "name": "グランオギュール",
+     "mark": "◎",
+     "ai_win_prob": 0.1967,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "ルナパッショーネ",
+     "mark": "○",
+     "ai_win_prob": 0.138,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "フルーツバスケット",
+     "mark": "▲",
+     "ai_win_prob": 0.1295,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "ホウオウモノポリー",
+     "mark": "△",
+     "ai_win_prob": 0.0893,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "コラリオン",
+     "mark": "△",
+     "ai_win_prob": 0.0764,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "レゾンフォルテ",
+     "mark": "",
+     "ai_win_prob": 0.0718,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "ラガリーガ",
+     "mark": "",
+     "ai_win_prob": 0.0668,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "トップレイアー",
+     "mark": "",
+     "ai_win_prob": 0.0602,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "コスモイェーガー",
+     "mark": "",
+     "ai_win_prob": 0.0479,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "アヴィアトーレ",
+     "mark": "",
+     "ai_win_prob": 0.0474,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "キャピタルストーン",
+     "mark": "",
+     "ai_win_prob": 0.0383,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "ノドゥス",
+     "mark": "",
+     "ai_win_prob": 0.0364,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "バーチディダーマ",
+     "mark": "",
+     "ai_win_prob": 0.0011,
+     "value_pick": false
+    }
+   ],
+   "tickets": []
+  },
+  {
+   "id": "202605040610",
+   "date": "2026-10-17",
+   "course": "東京",
+   "no": 10,
+   "name": "伊勢佐木S",
+   "start": "15:00",
+   "surface": "ダート",
+   "distance": 2100,
+   "field": 15,
+   "predicted_at": "2026-10-13 21:11",
+   "horses": [
+    {
+     "number": null,
+     "name": "ビービーアジャイル",
+     "mark": "◎",
+     "ai_win_prob": 0.2558,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "ロングウェイホーム",
+     "mark": "○",
+     "ai_win_prob": 0.1858,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "ライノ",
+     "mark": "▲",
+     "ai_win_prob": 0.1465,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "エムズビギン",
+     "mark": "△",
+     "ai_win_prob": 0.1193,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "ロードブレイズ",
+     "mark": "△",
+     "ai_win_prob": 0.0671,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "ヴァンドーム",
+     "mark": "",
+     "ai_win_prob": 0.045,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "インペリアルライン",
+     "mark": "",
+     "ai_win_prob": 0.0346,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "タイセイカイザー",
+     "mark": "",
+     "ai_win_prob": 0.0316,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "メイショウフジ",
+     "mark": "",
+     "ai_win_prob": 0.03,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "ヴァナルガンド",
+     "mark": "",
+     "ai_win_prob": 0.0271,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "モズロックンロール",
+     "mark": "",
+     "ai_win_prob": 0.0138,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "インジケーター",
+     "mark": "",
+     "ai_win_prob": 0.013,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "オメガタキシード",
+     "mark": "",
+     "ai_win_prob": 0.0122,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "シャルクハフト",
+     "mark": "",
+     "ai_win_prob": 0.0119,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "タンゴバイラリン",
+     "mark": "",
+     "ai_win_prob": 0.0061,
+     "value_pick": false
+    }
+   ],
+   "tickets": []
+  },
+  {
+   "id": "202605040611",
+   "date": "2026-10-17",
+   "course": "東京",
+   "no": 11,
+   "name": "富士S",
+   "start": "15:45",
+   "surface": "芝",
+   "distance": 1600,
+   "field": 14,
+   "predicted_at": "2026-10-13 21:11",
+   "horses": [
+    {
+     "number": null,
+     "name": "アドマイヤズーム",
+     "mark": "◎",
+     "ai_win_prob": 0.2217,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "エコロアルバ",
+     "mark": "○",
+     "ai_win_prob": 0.1676,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "トロヴァトーレ",
+     "mark": "▲",
+     "ai_win_prob": 0.1365,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "アンパドゥ",
+     "mark": "△",
+     "ai_win_prob": 0.1094,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "ファンダム",
+     "mark": "△",
+     "ai_win_prob": 0.0858,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "ミトノオルフェ",
+     "mark": "",
+     "ai_win_prob": 0.0626,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "ファーヴェント",
+     "mark": "",
+     "ai_win_prob": 0.0612,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "マジックサンズ",
+     "mark": "",
+     "ai_win_prob": 0.0526,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "エンペラーズソード",
+     "mark": "",
+     "ai_win_prob": 0.028,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "キープカルム",
+     "mark": "",
+     "ai_win_prob": 0.0258,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "デビットバローズ",
+     "mark": "",
+     "ai_win_prob": 0.0217,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "ウォーターリヒト",
+     "mark": "",
+     "ai_win_prob": 0.0163,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "シュガークン",
+     "mark": "",
+     "ai_win_prob": 0.008,
+     "value_pick": false
+    },
+    {
+     "number": null,
+     "name": "シンフォーエバー",
+     "mark": "",
+     "ai_win_prob": 0.0028,
+     "value_pick": false
+    }
+   ],
+   "tickets": []
+  }
+ ]
+}

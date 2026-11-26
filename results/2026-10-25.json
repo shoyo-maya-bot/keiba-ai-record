@@ -1,0 +1,901 @@
+{
+ "date": "2026-10-25",
+ "picks": [
+  {
+   "race": "京都1R",
+   "number": 3,
+   "horse": "マリナーヴァレイ",
+   "mark": "◎",
+   "value_pick": false,
+   "finish": 5
+  },
+  {
+   "race": "京都1R",
+   "number": 1,
+   "horse": "ナオミガサイキョウ",
+   "mark": "○",
+   "value_pick": false,
+   "finish": 1
+  },
+  {
+   "race": "京都1R",
+   "number": 6,
+   "horse": "ウインブリーズ",
+   "mark": "▲",
+   "value_pick": false,
+   "finish": 6
+  },
+  {
+   "race": "京都2R",
+   "number": 4,
+   "horse": "サルトヴェローチェ",
+   "mark": "◎",
+   "value_pick": false,
+   "finish": 2
+  },
+  {
+   "race": "京都2R",
+   "number": 5,
+   "horse": "タガノゲイル",
+   "mark": "○",
+   "value_pick": false,
+   "finish": 1
+  },
+  {
+   "race": "京都2R",
+   "number": 7,
+   "horse": "メイショウギフト",
+   "mark": "▲",
+   "value_pick": false,
+   "finish": 9
+  },
+  {
+   "race": "京都3R",
+   "number": 2,
+   "horse": "ドンクラッシュ",
+   "mark": "◎",
+   "value_pick": false,
+   "finish": 2
+  },
+  {
+   "race": "京都3R",
+   "number": 6,
+   "horse": "デュアルサイン",
+   "mark": "○",
+   "value_pick": false,
+   "finish": 3
+  },
+  {
+   "race": "京都3R",
+   "number": 5,
+   "horse": "シュプレヒコール",
+   "mark": "▲",
+   "value_pick": false,
+   "finish": null
+  },
+  {
+   "race": "京都4R",
+   "number": 15,
+   "horse": "ザラフェット",
+   "mark": "◎",
+   "value_pick": false,
+   "finish": 8
+  },
+  {
+   "race": "京都4R",
+   "number": 4,
+   "horse": "マーゴットヴィム",
+   "mark": "○",
+   "value_pick": false,
+   "finish": 9
+  },
+  {
+   "race": "京都4R",
+   "number": 7,
+   "horse": "スナークゴーギャン",
+   "mark": "▲",
+   "value_pick": false,
+   "finish": 13
+  },
+  {
+   "race": "京都5R",
+   "number": 1,
+   "horse": "ノイエルング",
+   "mark": "◎",
+   "value_pick": false,
+   "finish": 2
+  },
+  {
+   "race": "京都5R",
+   "number": 8,
+   "horse": "ダノンカンタービレ",
+   "mark": "○",
+   "value_pick": false,
+   "finish": 1
+  },
+  {
+   "race": "京都5R",
+   "number": 7,
+   "horse": "ゴールデンプロミス",
+   "mark": "▲",
+   "value_pick": false,
+   "finish": 3
+  },
+  {
+   "race": "京都6R",
+   "number": 11,
+   "horse": "ヤエギリ",
+   "mark": "◎",
+   "value_pick": false,
+   "finish": 3
+  },
+  {
+   "race": "京都6R",
+   "number": 12,
+   "horse": "タイセイドラード",
+   "mark": "○",
+   "value_pick": false,
+   "finish": 1
+  },
+  {
+   "race": "京都6R",
+   "number": 5,
+   "horse": "エイユーファイヤー",
+   "mark": "▲",
+   "value_pick": false,
+   "finish": 7
+  },
+  {
+   "race": "京都7R",
+   "number": 5,
+   "horse": "ルーチェブリラーレ",
+   "mark": "◎",
+   "value_pick": false,
+   "finish": 3
+  },
+  {
+   "race": "京都7R",
+   "number": 3,
+   "horse": "サトノアグード",
+   "mark": "○",
+   "value_pick": false,
+   "finish": 1
+  },
+  {
+   "race": "京都7R",
+   "number": 8,
+   "horse": "ブラックシャリマー",
+   "mark": "▲",
+   "value_pick": false,
+   "finish": 4
+  },
+  {
+   "race": "京都8R",
+   "number": 3,
+   "horse": "ルージュスプリヤ",
+   "mark": "◎",
+   "value_pick": false,
+   "finish": 1
+  },
+  {
+   "race": "京都8R",
+   "number": 18,
+   "horse": "マウンテンバローズ",
+   "mark": "○",
+   "value_pick": false,
+   "finish": 2
+  },
+  {
+   "race": "京都8R",
+   "number": 17,
+   "horse": "マーゴットミスト",
+   "mark": "▲",
+   "value_pick": false,
+   "finish": 11
+  },
+  {
+   "race": "京都9R",
+   "number": 1,
+   "horse": "フランソワーズ",
+   "mark": "◎",
+   "value_pick": false,
+   "finish": 3
+  },
+  {
+   "race": "京都9R",
+   "number": 5,
+   "horse": "ミランダスマイル",
+   "mark": "○",
+   "value_pick": false,
+   "finish": 2
+  },
+  {
+   "race": "京都9R",
+   "number": 8,
+   "horse": "ブレイクガール",
+   "mark": "▲",
+   "value_pick": false,
+   "finish": 7
+  },
+  {
+   "race": "京都10R",
+   "number": 6,
+   "horse": "ギュルヴィ",
+   "mark": "◎",
+   "value_pick": false,
+   "finish": 9
+  },
+  {
+   "race": "京都10R",
+   "number": 13,
+   "horse": "ゴールデンクラウド",
+   "mark": "○",
+   "value_pick": false,
+   "finish": 4
+  },
+  {
+   "race": "京都10R",
+   "number": 5,
+   "horse": "リアライズカミオン",
+   "mark": "▲",
+   "value_pick": false,
+   "finish": 8
+  },
+  {
+   "race": "京都11R",
+   "number": 8,
+   "horse": "ロブチェン",
+   "mark": "◎",
+   "value_pick": false,
+   "finish": 14
+  },
+  {
+   "race": "京都11R",
+   "number": 10,
+   "horse": "ダノンヒストリー",
+   "mark": "○",
+   "value_pick": false,
+   "finish": 3
+  },
+  {
+   "race": "京都11R",
+   "number": 6,
+   "horse": "バステール",
+   "mark": "▲",
+   "value_pick": false,
+   "finish": 2
+  },
+  {
+   "race": "京都12R",
+   "number": 1,
+   "horse": "ペプチドレオン",
+   "mark": "◎",
+   "value_pick": false,
+   "finish": 11
+  },
+  {
+   "race": "京都12R",
+   "number": 11,
+   "horse": "ソニックステップ",
+   "mark": "○",
+   "value_pick": false,
+   "finish": 5
+  },
+  {
+   "race": "京都12R",
+   "number": 12,
+   "horse": "ポッドドンナー",
+   "mark": "▲",
+   "value_pick": false,
+   "finish": 2
+  },
+  {
+   "race": "新潟1R",
+   "number": 6,
+   "horse": "クラストムーン",
+   "mark": "◎",
+   "value_pick": false,
+   "finish": 5
+  },
+  {
+   "race": "新潟1R",
+   "number": 9,
+   "horse": "クールガモーン",
+   "mark": "○",
+   "value_pick": false,
+   "finish": 4
+  },
+  {
+   "race": "新潟1R",
+   "number": 5,
+   "horse": "リアルジャパン",
+   "mark": "▲",
+   "value_pick": false,
+   "finish": 11
+  },
+  {
+   "race": "新潟2R",
+   "number": 4,
+   "horse": "プリメラエストレラ",
+   "mark": "◎",
+   "value_pick": false,
+   "finish": 2
+  },
+  {
+   "race": "新潟2R",
+   "number": 1,
+   "horse": "レガーメフォルテ",
+   "mark": "○",
+   "value_pick": false,
+   "finish": 7
+  },
+  {
+   "race": "新潟2R",
+   "number": 5,
+   "horse": "エコロヴァルド",
+   "mark": "▲",
+   "value_pick": false,
+   "finish": 1
+  },
+  {
+   "race": "新潟3R",
+   "number": 18,
+   "horse": "サンライズエイト",
+   "mark": "◎",
+   "value_pick": false,
+   "finish": 1
+  },
+  {
+   "race": "新潟3R",
+   "number": 17,
+   "horse": "スロノス",
+   "mark": "○",
+   "value_pick": false,
+   "finish": 13
+  },
+  {
+   "race": "新潟3R",
+   "number": 14,
+   "horse": "ルクスアルカード",
+   "mark": "▲",
+   "value_pick": false,
+   "finish": 2
+  },
+  {
+   "race": "新潟4R",
+   "number": 4,
+   "horse": "アーガイルショア",
+   "mark": "◎",
+   "value_pick": false,
+   "finish": 3
+  },
+  {
+   "race": "新潟4R",
+   "number": 9,
+   "horse": "ヨルヴィック",
+   "mark": "○",
+   "value_pick": false,
+   "finish": 9
+  },
+  {
+   "race": "新潟4R",
+   "number": 6,
+   "horse": "ミエスタ",
+   "mark": "▲",
+   "value_pick": false,
+   "finish": 4
+  },
+  {
+   "race": "新潟5R",
+   "number": 16,
+   "horse": "クラフティ",
+   "mark": "◎",
+   "value_pick": false,
+   "finish": 9
+  },
+  {
+   "race": "新潟5R",
+   "number": 18,
+   "horse": "ユメイチズ",
+   "mark": "○",
+   "value_pick": false,
+   "finish": 18
+  },
+  {
+   "race": "新潟5R",
+   "number": 15,
+   "horse": "サークル",
+   "mark": "▲",
+   "value_pick": false,
+   "finish": 15
+  },
+  {
+   "race": "新潟6R",
+   "number": 3,
+   "horse": "ハイライトニング",
+   "mark": "◎",
+   "value_pick": false,
+   "finish": 1
+  },
+  {
+   "race": "新潟6R",
+   "number": 1,
+   "horse": "トップデュオ",
+   "mark": "○",
+   "value_pick": false,
+   "finish": 6
+  },
+  {
+   "race": "新潟6R",
+   "number": 2,
+   "horse": "スクイーズアウト",
+   "mark": "▲",
+   "value_pick": false,
+   "finish": 9
+  },
+  {
+   "race": "新潟7R",
+   "number": 2,
+   "horse": "ワダツミ",
+   "mark": "◎",
+   "value_pick": false,
+   "finish": 1
+  },
+  {
+   "race": "新潟7R",
+   "number": 11,
+   "horse": "ダイナソーコー",
+   "mark": "○",
+   "value_pick": false,
+   "finish": 12
+  },
+  {
+   "race": "新潟7R",
+   "number": 9,
+   "horse": "アンビアンス",
+   "mark": "▲",
+   "value_pick": false,
+   "finish": 7
+  },
+  {
+   "race": "新潟8R",
+   "number": 13,
+   "horse": "アスクドゥチャンプ",
+   "mark": "◎",
+   "value_pick": false,
+   "finish": 4
+  },
+  {
+   "race": "新潟8R",
+   "number": 4,
+   "horse": "リバーソニック",
+   "mark": "○",
+   "value_pick": false,
+   "finish": 3
+  },
+  {
+   "race": "新潟8R",
+   "number": 10,
+   "horse": "クラテロス",
+   "mark": "▲",
+   "value_pick": false,
+   "finish": 7
+  },
+  {
+   "race": "新潟9R",
+   "number": 2,
+   "horse": "シャンパンライフ",
+   "mark": "◎",
+   "value_pick": false,
+   "finish": 6
+  },
+  {
+   "race": "新潟9R",
+   "number": 9,
+   "horse": "ジュナベーラ",
+   "mark": "○",
+   "value_pick": false,
+   "finish": 9
+  },
+  {
+   "race": "新潟9R",
+   "number": 6,
+   "horse": "コウギョク",
+   "mark": "▲",
+   "value_pick": false,
+   "finish": 8
+  },
+  {
+   "race": "新潟10R",
+   "number": 7,
+   "horse": "ベネスピラ",
+   "mark": "◎",
+   "value_pick": false,
+   "finish": 6
+  },
+  {
+   "race": "新潟10R",
+   "number": 12,
+   "horse": "コンフォルツァ",
+   "mark": "○",
+   "value_pick": false,
+   "finish": 8
+  },
+  {
+   "race": "新潟10R",
+   "number": 1,
+   "horse": "マイネルアズーロ",
+   "mark": "▲",
+   "value_pick": false,
+   "finish": 4
+  },
+  {
+   "race": "新潟11R",
+   "number": 14,
+   "horse": "カウスリップ",
+   "mark": "◎",
+   "value_pick": false,
+   "finish": 3
+  },
+  {
+   "race": "新潟11R",
+   "number": 3,
+   "horse": "ヴェントゥーラ",
+   "mark": "○",
+   "value_pick": false,
+   "finish": 15
+  },
+  {
+   "race": "新潟11R",
+   "number": 15,
+   "horse": "ポールセン",
+   "mark": "▲",
+   "value_pick": false,
+   "finish": 17
+  },
+  {
+   "race": "新潟12R",
+   "number": 10,
+   "horse": "アメリカンビヨンド",
+   "mark": "◎",
+   "value_pick": false,
+   "finish": 3
+  },
+  {
+   "race": "新潟12R",
+   "number": 1,
+   "horse": "シュヴァルツシルト",
+   "mark": "○",
+   "value_pick": false,
+   "finish": 10
+  },
+  {
+   "race": "新潟12R",
+   "number": 2,
+   "horse": "パヴィーア",
+   "mark": "▲",
+   "value_pick": false,
+   "finish": 3
+  },
+  {
+   "race": "東京1R",
+   "number": 2,
+   "horse": "エコロゴッド",
+   "mark": "◎",
+   "value_pick": false,
+   "finish": 9
+  },
+  {
+   "race": "東京1R",
+   "number": 8,
+   "horse": "オーディンスピア",
+   "mark": "○",
+   "value_pick": false,
+   "finish": 8
+  },
+  {
+   "race": "東京1R",
+   "number": 13,
+   "horse": "メジャーシンガー",
+   "mark": "▲",
+   "value_pick": false,
+   "finish": 2
+  },
+  {
+   "race": "東京2R",
+   "number": 7,
+   "horse": "ヴェルバーニア",
+   "mark": "◎",
+   "value_pick": false,
+   "finish": 3
+  },
+  {
+   "race": "東京2R",
+   "number": 2,
+   "horse": "シアルナーレ",
+   "mark": "○",
+   "value_pick": false,
+   "finish": 1
+  },
+  {
+   "race": "東京2R",
+   "number": 4,
+   "horse": "ウイニングレイ",
+   "mark": "▲",
+   "value_pick": false,
+   "finish": 2
+  },
+  {
+   "race": "東京3R",
+   "number": 10,
+   "horse": "ポストトゥルース",
+   "mark": "◎",
+   "value_pick": false,
+   "finish": 1
+  },
+  {
+   "race": "東京3R",
+   "number": 9,
+   "horse": "ヒシホライゾン",
+   "mark": "○",
+   "value_pick": false,
+   "finish": 5
+  },
+  {
+   "race": "東京3R",
+   "number": 1,
+   "horse": "イグナイトフィール",
+   "mark": "▲",
+   "value_pick": false,
+   "finish": 2
+  },
+  {
+   "race": "東京6R",
+   "number": 11,
+   "horse": "クリスタルシュガー",
+   "mark": "◎",
+   "value_pick": false,
+   "finish": 3
+  },
+  {
+   "race": "東京6R",
+   "number": 14,
+   "horse": "ミストヴェール",
+   "mark": "○",
+   "value_pick": false,
+   "finish": 1
+  },
+  {
+   "race": "東京6R",
+   "number": 7,
+   "horse": "レインワルティア",
+   "mark": "▲",
+   "value_pick": false,
+   "finish": 14
+  },
+  {
+   "race": "東京7R",
+   "number": 6,
+   "horse": "ミヤエスケープ",
+   "mark": "◎",
+   "value_pick": false,
+   "finish": 1
+  },
+  {
+   "race": "東京7R",
+   "number": 5,
+   "horse": "ステラノヴァ",
+   "mark": "○",
+   "value_pick": false,
+   "finish": 5
+  },
+  {
+   "race": "東京7R",
+   "number": 4,
+   "horse": "ロードフロイデ",
+   "mark": "▲",
+   "value_pick": false,
+   "finish": 8
+  },
+  {
+   "race": "東京8R",
+   "number": 6,
+   "horse": "ケールハイム",
+   "mark": "◎",
+   "value_pick": false,
+   "finish": 14
+  },
+  {
+   "race": "東京8R",
+   "number": 3,
+   "horse": "カズノダイジョウ",
+   "mark": "○",
+   "value_pick": false,
+   "finish": 12
+  },
+  {
+   "race": "東京8R",
+   "number": 11,
+   "horse": "デイジー",
+   "mark": "▲",
+   "value_pick": false,
+   "finish": 1
+  },
+  {
+   "race": "東京9R",
+   "number": 9,
+   "horse": "パイシャオピン",
+   "mark": "◎",
+   "value_pick": false,
+   "finish": 2
+  },
+  {
+   "race": "東京9R",
+   "number": 7,
+   "horse": "ラストレガシー",
+   "mark": "○",
+   "value_pick": false,
+   "finish": 5
+  },
+  {
+   "race": "東京9R",
+   "number": 1,
+   "horse": "サンカルミア",
+   "mark": "▲",
+   "value_pick": false,
+   "finish": 8
+  },
+  {
+   "race": "東京10R",
+   "number": 2,
+   "horse": "クライスレリアーナ",
+   "mark": "◎",
+   "value_pick": false,
+   "finish": 1
+  },
+  {
+   "race": "東京10R",
+   "number": 1,
+   "horse": "ロートホルン",
+   "mark": "○",
+   "value_pick": false,
+   "finish": 4
+  },
+  {
+   "race": "東京10R",
+   "number": 4,
+   "horse": "マイスターヴェルク",
+   "mark": "▲",
+   "value_pick": false,
+   "finish": 3
+  },
+  {
+   "race": "東京11R",
+   "number": 16,
+   "horse": "ワイワイレジェンド",
+   "mark": "◎",
+   "value_pick": false,
+   "finish": 16
+  },
+  {
+   "race": "東京11R",
+   "number": 4,
+   "horse": "ベルジュロネット",
+   "mark": "○",
+   "value_pick": false,
+   "finish": 1
+  },
+  {
+   "race": "東京11R",
+   "number": 2,
+   "horse": "メリディアンスター",
+   "mark": "▲",
+   "value_pick": false,
+   "finish": 2
+  },
+  {
+   "race": "東京12R",
+   "number": 2,
+   "horse": "ビンバラ",
+   "mark": "◎",
+   "value_pick": false,
+   "finish": 3
+  },
+  {
+   "race": "東京12R",
+   "number": 3,
+   "horse": "レッドエウロス",
+   "mark": "○",
+   "value_pick": false,
+   "finish": 9
+  },
+  {
+   "race": "東京12R",
+   "number": 11,
+   "horse": "タイセイジェイド",
+   "mark": "▲",
+   "value_pick": false,
+   "finish": 1
+  }
+ ],
+ "tickets": [
+  {
+   "race": "京都8R",
+   "kind": "ワイド",
+   "combo": "1-11",
+   "payout_per_100": 0
+  },
+  {
+   "race": "京都8R",
+   "kind": "ワイド",
+   "combo": "1-8",
+   "payout_per_100": 0
+  },
+  {
+   "race": "京都8R",
+   "kind": "馬連",
+   "combo": "1-17",
+   "payout_per_100": 0
+  },
+  {
+   "race": "京都8R",
+   "kind": "三連複",
+   "combo": "1-3-18",
+   "payout_per_100": 0
+  },
+  {
+   "race": "京都11R",
+   "kind": "三連複",
+   "combo": "8-10-17",
+   "payout_per_100": 0
+  },
+  {
+   "race": "京都11R",
+   "kind": "三連複",
+   "combo": "7-8-10",
+   "payout_per_100": 0
+  },
+  {
+   "race": "東京1R",
+   "kind": "ワイド",
+   "combo": "8-13",
+   "payout_per_100": 0
+  },
+  {
+   "race": "東京1R",
+   "kind": "ワイド",
+   "combo": "12-13",
+   "payout_per_100": 0
+  },
+  {
+   "race": "東京1R",
+   "kind": "三連複",
+   "combo": "4-8-12",
+   "payout_per_100": 0
+  },
+  {
+   "race": "東京1R",
+   "kind": "三連複",
+   "combo": "2-11-12",
+   "payout_per_100": 0
+  },
+  {
+   "race": "東京3R",
+   "kind": "ワイド",
+   "combo": "1-9",
+   "payout_per_100": 0
+  },
+  {
+   "race": "東京3R",
+   "kind": "ワイド",
+   "combo": "5-9",
+   "payout_per_100": 0
+  },
+  {
+   "race": "東京3R",
+   "kind": "馬連",
+   "combo": "2-9",
+   "payout_per_100": 0
+  }
+ ]
+}
