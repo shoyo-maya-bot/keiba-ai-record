@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-27 20:38",
+ "generated": "2026-11-28 08:39",
  "races": [
   {
    "id": "202608050701",
@@ -11,131 +11,141 @@
    "surface": "ダート",
    "distance": 1400,
    "field": 16,
-   "predicted_at": "2026-11-27 20:38",
+   "predicted_at": "2026-11-28 08:39",
    "horses": [
     {
      "number": 10.0,
      "name": "エルダークローネ",
      "mark": "◎",
-     "ai_win_prob": 0.2136,
+     "ai_win_prob": 0.2925,
      "value_pick": false
     },
     {
      "number": 15.0,
      "name": "ドラゴンジョルノ",
      "mark": "○",
-     "ai_win_prob": 0.0871,
+     "ai_win_prob": 0.2138,
      "value_pick": false
     },
     {
      "number": 12.0,
      "name": "センチュリースカイ",
      "mark": "▲",
-     "ai_win_prob": 0.3512,
+     "ai_win_prob": 0.1114,
      "value_pick": false
     },
     {
      "number": 5.0,
      "name": "カムトゥルー",
      "mark": "△",
-     "ai_win_prob": 0.034,
+     "ai_win_prob": 0.0385,
      "value_pick": false
     },
     {
      "number": 7.0,
      "name": "テーオーダーウィン",
      "mark": "△",
-     "ai_win_prob": 0.1232,
+     "ai_win_prob": 0.0525,
      "value_pick": false
     },
     {
      "number": 11.0,
      "name": "レクリドジョワ",
      "mark": "",
-     "ai_win_prob": 0.0261,
+     "ai_win_prob": 0.0447,
      "value_pick": false
     },
     {
      "number": 1.0,
      "name": "ソリドゥス",
      "mark": "",
-     "ai_win_prob": 0.0094,
+     "ai_win_prob": 0.0725,
      "value_pick": false
     },
     {
      "number": 13.0,
      "name": "ランズエンド",
      "mark": "",
-     "ai_win_prob": 0.0293,
+     "ai_win_prob": 0.0329,
      "value_pick": false
     },
     {
      "number": 6.0,
      "name": "モアザンヴォルト",
      "mark": "",
-     "ai_win_prob": 0.0172,
+     "ai_win_prob": 0.0304,
      "value_pick": false
     },
     {
      "number": 4.0,
      "name": "ムーンパッセ",
      "mark": "",
-     "ai_win_prob": 0.0111,
+     "ai_win_prob": 0.0431,
      "value_pick": false
     },
     {
      "number": 14.0,
      "name": "ウィザードシチー",
      "mark": "",
-     "ai_win_prob": 0.0184,
+     "ai_win_prob": 0.0139,
      "value_pick": false
     },
     {
      "number": 8.0,
      "name": "ソーハッピー",
      "mark": "",
-     "ai_win_prob": 0.0392,
+     "ai_win_prob": 0.0092,
      "value_pick": false
     },
     {
      "number": 2.0,
      "name": "ミスターキリシマ",
      "mark": "",
-     "ai_win_prob": 0.0045,
+     "ai_win_prob": 0.0158,
      "value_pick": false
     },
     {
      "number": 9.0,
      "name": "ティンクルピクシー",
      "mark": "",
-     "ai_win_prob": 0.0209,
+     "ai_win_prob": 0.0132,
      "value_pick": false
     },
     {
      "number": 16.0,
      "name": "ツイストリフト",
      "mark": "",
-     "ai_win_prob": 0.0102,
+     "ai_win_prob": 0.0103,
      "value_pick": false
     },
     {
      "number": 3.0,
      "name": "キタノディレク",
      "mark": "",
-     "ai_win_prob": 0.0046,
+     "ai_win_prob": 0.0053,
      "value_pick": false
     }
    ],
    "tickets": [
     {
      "kind": "ワイド",
-     "combo": "5-12",
-     "ai_hit_prob": 0.0875
+     "combo": "1-15",
+     "ai_hit_prob": 0.1025
     },
     {
      "kind": "ワイド",
-     "combo": "12-13",
-     "ai_hit_prob": 0.0773
+     "combo": "7-10",
+     "ai_hit_prob": 0.0995
+    },
+    {
+     "kind": "三連複",
+     "combo": "1-10-11",
+     "ai_hit_prob": 0.0092
+    },
+    {
+     "kind": "三連複",
+     "combo": "1-5-10",
+     "ai_hit_prob": 0.0081
     }
    ]
   },
@@ -149,122 +159,138 @@
    "surface": "芝",
    "distance": 1600,
    "field": 16,
-   "predicted_at": "2026-11-27 20:38",
+   "predicted_at": "2026-11-28 08:39",
    "horses": [
     {
      "number": 15.0,
      "name": "ブロッサムスピア",
      "mark": "◎",
-     "ai_win_prob": 0.295,
+     "ai_win_prob": 0.2456,
      "value_pick": false
     },
     {
      "number": 1.0,
      "name": "アドマイヤキングス",
      "mark": "○",
-     "ai_win_prob": 0.218,
+     "ai_win_prob": 0.1775,
      "value_pick": false
     },
     {
      "number": 7.0,
      "name": "ナジュム",
      "mark": "▲",
-     "ai_win_prob": 0.1106,
+     "ai_win_prob": 0.0884,
      "value_pick": false
     },
     {
      "number": 2.0,
      "name": "ムッチリスタイル",
      "mark": "△",
-     "ai_win_prob": 0.0944,
+     "ai_win_prob": 0.1008,
      "value_pick": false
     },
     {
      "number": 11.0,
      "name": "フクノブルースカイ",
      "mark": "△",
-     "ai_win_prob": 0.0555,
+     "ai_win_prob": 0.0351,
      "value_pick": false
     },
     {
      "number": 3.0,
      "name": "サンクサンス",
      "mark": "",
-     "ai_win_prob": 0.0427,
+     "ai_win_prob": 0.0258,
      "value_pick": false
     },
     {
      "number": 6.0,
      "name": "ブラックミューズ",
      "mark": "",
-     "ai_win_prob": 0.039,
+     "ai_win_prob": 0.06,
      "value_pick": false
     },
     {
      "number": 5.0,
      "name": "マスリュウオー",
      "mark": "",
-     "ai_win_prob": 0.0287,
+     "ai_win_prob": 0.0224,
      "value_pick": false
     },
     {
      "number": 10.0,
      "name": "ピースオーカー",
      "mark": "",
-     "ai_win_prob": 0.0253,
+     "ai_win_prob": 0.1001,
      "value_pick": false
     },
     {
      "number": 4.0,
      "name": "ランゲ",
      "mark": "",
-     "ai_win_prob": 0.0215,
+     "ai_win_prob": 0.0201,
      "value_pick": false
     },
     {
      "number": 16.0,
      "name": "レイヨンラゼール",
      "mark": "",
-     "ai_win_prob": 0.0204,
+     "ai_win_prob": 0.033,
      "value_pick": false
     },
     {
      "number": 9.0,
      "name": "ロンリーマン",
      "mark": "",
-     "ai_win_prob": 0.0178,
+     "ai_win_prob": 0.0113,
      "value_pick": false
     },
     {
      "number": 12.0,
      "name": "トルネードサンダー",
      "mark": "",
-     "ai_win_prob": 0.0107,
+     "ai_win_prob": 0.008,
      "value_pick": false
     },
     {
      "number": 14.0,
      "name": "ガヤーズランボー",
      "mark": "",
-     "ai_win_prob": 0.009,
+     "ai_win_prob": 0.0311,
      "value_pick": false
     },
     {
      "number": 8.0,
      "name": "ボウアンドアロー",
      "mark": "",
-     "ai_win_prob": 0.0072,
+     "ai_win_prob": 0.0284,
      "value_pick": false
     },
     {
      "number": 13.0,
      "name": "ココフルール",
      "mark": "",
-     "ai_win_prob": 0.0041,
+     "ai_win_prob": 0.0124,
      "value_pick": false
     }
    ],
-   "tickets": []
+   "tickets": [
+    {
+     "kind": "複勝",
+     "combo": "10",
+     "ai_hit_prob": 0.3009
+    },
+    {
+     "kind": "三連複",
+     "combo": "1-6-10",
+     "ai_hit_prob": 0.0087
+    },
+    {
+     "kind": "三連複",
+     "combo": "1-2-6",
+     "ai_hit_prob": 0.0088
+    }
+   ]
   },
   {
    "id": "202608050705",
@@ -276,110 +302,125 @@
    "surface": "芝",
    "distance": 1600,
    "field": 13,
-   "predicted_at": "2026-11-27 20:38",
+   "predicted_at": "2026-11-28 08:39",
    "horses": [
     {
      "number": 3.0,
      "name": "エイカイコールマン",
      "mark": "◎",
-     "ai_win_prob": 0.3247,
+     "ai_win_prob": 0.1757,
      "value_pick": false
     },
     {
      "number": 11.0,
      "name": "ビッグスペンダー",
      "mark": "○",
-     "ai_win_prob": 0.1387,
+     "ai_win_prob": 0.1524,
      "value_pick": false
     },
     {
      "number": 9.0,
      "name": "エドッコ",
      "mark": "▲",
-     "ai_win_prob": 0.2413,
+     "ai_win_prob": 0.2271,
      "value_pick": false
     },
     {
      "number": 13.0,
      "name": "ゲットザピーク",
      "mark": "△",
-     "ai_win_prob": 0.0485,
+     "ai_win_prob": 0.1284,
      "value_pick": false
     },
     {
      "number": 6.0,
      "name": "ブレイズベイ",
      "mark": "△",
-     "ai_win_prob": 0.0297,
+     "ai_win_prob": 0.0163,
      "value_pick": false
     },
     {
      "number": 4.0,
      "name": "マーゴットフロイデ",
      "mark": "",
-     "ai_win_prob": 0.0791,
+     "ai_win_prob": 0.0307,
      "value_pick": false
     },
     {
      "number": 12.0,
      "name": "エデンヴァレー",
      "mark": "",
-     "ai_win_prob": 0.0461,
+     "ai_win_prob": 0.0517,
      "value_pick": false
     },
     {
      "number": 8.0,
      "name": "ケンシオン",
      "mark": "",
-     "ai_win_prob": 0.0299,
+     "ai_win_prob": 0.1247,
      "value_pick": false
     },
     {
      "number": 10.0,
      "name": "トウカイヘスティア",
      "mark": "",
-     "ai_win_prob": 0.0166,
+     "ai_win_prob": 0.0202,
      "value_pick": false
     },
     {
      "number": 2.0,
      "name": "マリンテティス",
      "mark": "",
-     "ai_win_prob": 0.0044,
+     "ai_win_prob": 0.006,
      "value_pick": false
     },
     {
      "number": 7.0,
      "name": "ゲッパクフウセイ",
      "mark": "",
-     "ai_win_prob": 0.0121,
+     "ai_win_prob": 0.0092,
      "value_pick": false
     },
     {
      "number": 5.0,
      "name": "ドウケシ",
      "mark": "",
-     "ai_win_prob": 0.0151,
+     "ai_win_prob": 0.0218,
      "value_pick": false
     },
     {
      "number": 1.0,
      "name": "ノブチャン",
      "mark": "",
-     "ai_win_prob": 0.0138,
+     "ai_win_prob": 0.0357,
      "value_pick": false
     }
    ],
    "tickets": [
     {
-     "kind": "三連複",
-     "combo": "3-9-13",
-     "ai_hit_prob": 0.0435
+     "kind": "複勝",
+     "combo": "13",
+     "ai_hit_prob": 0.3798
+    },
+    {
+     "kind": "ワイド",
+     "combo": "12-13",
+     "ai_hit_prob": 0.0513
+    },
+    {
+     "kind": "ワイド",
+     "combo": "8-13",
+     "ai_hit_prob": 0.1074
     },
     {
      "kind": "三連複",
-     "combo": "3-5-9",
-     "ai_hit_prob": 0.0162
+     "combo": "9-11-13",
+     "ai_hit_prob": 0.0391
+    },
+    {
+     "kind": "三連複",
+     "combo": "8-9-12",
+     "ai_hit_prob": 0.0138
     }
    ]
   },
@@ -393,141 +434,141 @@
    "surface": "ダート",
    "distance": 1400,
    "field": 16,
-   "predicted_at": "2026-11-27 20:38",
+   "predicted_at": "2026-11-28 08:39",
    "horses": [
     {
      "number": 6.0,
      "name": "サントクロワ",
      "mark": "◎",
-     "ai_win_prob": 0.0667,
+     "ai_win_prob": 0.1292,
      "value_pick": false
     },
     {
      "number": 12.0,
      "name": "ヒエラルキー",
      "mark": "○",
-     "ai_win_prob": 0.1847,
+     "ai_win_prob": 0.2016,
      "value_pick": false
     },
     {
      "number": 14.0,
      "name": "ブルアンジェロ",
      "mark": "▲",
-     "ai_win_prob": 0.3085,
+     "ai_win_prob": 0.1506,
      "value_pick": false
     },
     {
      "number": 11.0,
      "name": "ファルスタッフ",
      "mark": "△",
-     "ai_win_prob": 0.0421,
+     "ai_win_prob": 0.0385,
      "value_pick": false
     },
     {
      "number": 1.0,
      "name": "リラドンナ",
      "mark": "△",
-     "ai_win_prob": 0.033,
+     "ai_win_prob": 0.0485,
      "value_pick": false
     },
     {
      "number": 2.0,
      "name": "ハタシロサクラ",
      "mark": "",
-     "ai_win_prob": 0.0279,
+     "ai_win_prob": 0.0431,
      "value_pick": false
     },
     {
      "number": 4.0,
      "name": "エールドカナロア",
      "mark": "",
-     "ai_win_prob": 0.078,
+     "ai_win_prob": 0.0695,
      "value_pick": false
     },
     {
      "number": 16.0,
      "name": "ウィルオザウィスプ",
      "mark": "",
-     "ai_win_prob": 0.0526,
+     "ai_win_prob": 0.0324,
      "value_pick": false
     },
     {
      "number": 7.0,
      "name": "メイクドラマ",
      "mark": "",
-     "ai_win_prob": 0.0365,
+     "ai_win_prob": 0.0395,
      "value_pick": false
     },
     {
      "number": 15.0,
      "name": "トモジャクリエ",
      "mark": "",
-     "ai_win_prob": 0.0133,
+     "ai_win_prob": 0.0408,
      "value_pick": false
     },
     {
      "number": 8.0,
      "name": "リゼロン",
      "mark": "",
-     "ai_win_prob": 0.0174,
+     "ai_win_prob": 0.014,
      "value_pick": false
     },
     {
      "number": 9.0,
      "name": "レイセツ",
      "mark": "",
-     "ai_win_prob": 0.0135,
+     "ai_win_prob": 0.0203,
      "value_pick": false
     },
     {
      "number": 13.0,
      "name": "フラジオレット",
      "mark": "",
-     "ai_win_prob": 0.0585,
+     "ai_win_prob": 0.0734,
      "value_pick": false
     },
     {
      "number": 10.0,
      "name": "メイショウエンスイ",
      "mark": "",
-     "ai_win_prob": 0.0138,
+     "ai_win_prob": 0.0432,
      "value_pick": false
     },
     {
      "number": 3.0,
      "name": "ペアシェイプ",
      "mark": "",
-     "ai_win_prob": 0.0274,
+     "ai_win_prob": 0.0252,
      "value_pick": false
     },
     {
      "number": 5.0,
      "name": "ナムラクロエ",
      "mark": "",
-     "ai_win_prob": 0.026,
+     "ai_win_prob": 0.0301,
      "value_pick": false
     }
    ],
    "tickets": [
     {
      "kind": "ワイド",
-     "combo": "2-14",
-     "ai_hit_prob": 0.0593
+     "combo": "10-12",
+     "ai_hit_prob": 0.0547
     },
     {
      "kind": "ワイド",
-     "combo": "1-14",
-     "ai_hit_prob": 0.0681
+     "combo": "4-14",
+     "ai_hit_prob": 0.0641
     },
     {
      "kind": "三連複",
-     "combo": "12-13-14",
-     "ai_hit_prob": 0.0297
+     "combo": "12-14-16",
+     "ai_hit_prob": 0.0081
     },
     {
      "kind": "三連複",
-     "combo": "2-12-14",
-     "ai_hit_prob": 0.0156
+     "combo": "6-10-12",
+     "ai_hit_prob": 0.0089
     }
    ]
   },
@@ -541,157 +582,136 @@
    "surface": "芝",
    "distance": 1800,
    "field": 18,
-   "predicted_at": "2026-11-27 20:38",
+   "predicted_at": "2026-11-28 08:39",
    "horses": [
     {
      "number": 14.0,
      "name": "アドマイヤシュラ",
      "mark": "◎",
-     "ai_win_prob": 0.0745,
+     "ai_win_prob": 0.1309,
      "value_pick": false
     },
     {
      "number": 4.0,
      "name": "スノースケープ",
      "mark": "○",
-     "ai_win_prob": 0.2568,
+     "ai_win_prob": 0.1821,
      "value_pick": false
     },
     {
      "number": 9.0,
      "name": "ペイシャシス",
      "mark": "▲",
-     "ai_win_prob": 0.2541,
+     "ai_win_prob": 0.1095,
      "value_pick": false
     },
     {
      "number": 1.0,
      "name": "カラペルソナ",
      "mark": "△",
-     "ai_win_prob": 0.0313,
+     "ai_win_prob": 0.057,
      "value_pick": false
     },
     {
      "number": 2.0,
      "name": "コスモフィレンツェ",
      "mark": "△",
-     "ai_win_prob": 0.0268,
+     "ai_win_prob": 0.0635,
      "value_pick": false
     },
     {
      "number": 3.0,
      "name": "スマートティアナ",
      "mark": "",
-     "ai_win_prob": 0.0616,
+     "ai_win_prob": 0.0624,
      "value_pick": false
     },
     {
      "number": 10.0,
      "name": "ブランドブラン",
      "mark": "",
-     "ai_win_prob": 0.0164,
+     "ai_win_prob": 0.0143,
      "value_pick": false
     },
     {
      "number": 6.0,
      "name": "ニシノマルガリート",
      "mark": "",
-     "ai_win_prob": 0.0305,
+     "ai_win_prob": 0.0396,
      "value_pick": false
     },
     {
      "number": 18.0,
      "name": "アレンテージョ",
      "mark": "",
-     "ai_win_prob": 0.0159,
+     "ai_win_prob": 0.0251,
      "value_pick": false
     },
     {
      "number": 13.0,
      "name": "ブルーミングローズ",
      "mark": "",
-     "ai_win_prob": 0.0168,
+     "ai_win_prob": 0.0271,
      "value_pick": false
     },
     {
      "number": 5.0,
      "name": "ラッキーストーン",
      "mark": "",
-     "ai_win_prob": 0.0855,
+     "ai_win_prob": 0.1006,
      "value_pick": false
     },
     {
      "number": 8.0,
      "name": "アイスヴィレッジ",
      "mark": "",
-     "ai_win_prob": 0.0333,
+     "ai_win_prob": 0.064,
      "value_pick": false
     },
     {
      "number": 16.0,
      "name": "ゴーゴータカシ",
      "mark": "",
-     "ai_win_prob": 0.0303,
+     "ai_win_prob": 0.0343,
      "value_pick": false
     },
     {
      "number": 11.0,
      "name": "トップオンザヒル",
      "mark": "",
-     "ai_win_prob": 0.0098,
+     "ai_win_prob": 0.0108,
      "value_pick": false
     },
     {
      "number": 15.0,
      "name": "アージュドール",
      "mark": "",
-     "ai_win_prob": 0.009,
+     "ai_win_prob": 0.0249,
      "value_pick": false
     },
     {
      "number": 7.0,
      "name": "フィングステン",
      "mark": "",
-     "ai_win_prob": 0.0098,
+     "ai_win_prob": 0.0204,
      "value_pick": false
     },
     {
      "number": 17.0,
      "name": "マイネルビスマルク",
      "mark": "",
-     "ai_win_prob": 0.0292,
+     "ai_win_prob": 0.023,
      "value_pick": false
     },
     {
      "number": 12.0,
      "name": "ジャストビート",
      "mark": "",
-     "ai_win_prob": 0.0084,
+     "ai_win_prob": 0.0102,
      "value_pick": false
     }
    ],
-   "tickets": [
-    {
-     "kind": "ワイド",
-     "combo": "9-17",
-     "ai_hit_prob": 0.053
-    },
-    {
-     "kind": "ワイド",
-     "combo": "8-9",
-     "ai_hit_prob": 0.059
-    },
-    {
-     "kind": "三連複",
-     "combo": "4-5-9",
-     "ai_hit_prob": 0.0471
-    },
-    {
-     "kind": "三連複",
-     "combo": "4-9-10",
-     "ai_hit_prob": 0.0112
-    }
-   ]
+   "tickets": []
   },
   {
    "id": "202608050708",
@@ -703,134 +723,139 @@
    "surface": "ダート",
    "distance": 1200,
    "field": 15,
-   "predicted_at": "2026-11-27 20:38",
+   "predicted_at": "2026-11-28 08:39",
    "horses": [
     {
      "number": 3.0,
      "name": "オプティモ",
      "mark": "◎",
-     "ai_win_prob": 0.03,
+     "ai_win_prob": 0.0328,
      "value_pick": false
     },
     {
      "number": 12.0,
      "name": "モンサンゴールデン",
      "mark": "○",
-     "ai_win_prob": 0.0178,
+     "ai_win_prob": 0.0877,
      "value_pick": false
     },
     {
      "number": 13.0,
      "name": "レッドレベンディス",
      "mark": "▲",
-     "ai_win_prob": 0.2535,
+     "ai_win_prob": 0.0966,
      "value_pick": false
     },
     {
      "number": 11.0,
      "name": "カナタコナタ",
      "mark": "△",
-     "ai_win_prob": 0.0322,
+     "ai_win_prob": 0.0912,
      "value_pick": false
     },
     {
      "number": 9.0,
      "name": "ダノンモンテローザ",
      "mark": "△",
-     "ai_win_prob": 0.3482,
+     "ai_win_prob": 0.1385,
      "value_pick": false
     },
     {
      "number": 7.0,
      "name": "ロードヴィゴラス",
      "mark": "",
-     "ai_win_prob": 0.0353,
+     "ai_win_prob": 0.0247,
      "value_pick": false
     },
     {
      "number": 15.0,
      "name": "ミサビスケッツ",
      "mark": "",
-     "ai_win_prob": 0.0372,
+     "ai_win_prob": 0.0882,
      "value_pick": false
     },
     {
      "number": 8.0,
      "name": "エスカレイト",
      "mark": "",
-     "ai_win_prob": 0.0271,
+     "ai_win_prob": 0.0478,
      "value_pick": false
     },
     {
      "number": 1.0,
      "name": "ウーマンズパワー",
      "mark": "",
-     "ai_win_prob": 0.0054,
+     "ai_win_prob": 0.0386,
      "value_pick": false
     },
     {
      "number": 10.0,
      "name": "サヨノジャンボリー",
      "mark": "",
-     "ai_win_prob": 0.0041,
+     "ai_win_prob": 0.0295,
      "value_pick": false
     },
     {
      "number": 2.0,
      "name": "リアルアルバ",
      "mark": "",
-     "ai_win_prob": 0.109,
+     "ai_win_prob": 0.1377,
      "value_pick": false
     },
     {
      "number": 4.0,
      "name": "エコロレバン",
      "mark": "",
-     "ai_win_prob": 0.0488,
+     "ai_win_prob": 0.0374,
      "value_pick": false
     },
     {
      "number": 5.0,
      "name": "カワキタマナレア",
      "mark": "",
-     "ai_win_prob": 0.0173,
+     "ai_win_prob": 0.0354,
      "value_pick": false
     },
     {
      "number": 6.0,
      "name": "フェアリーライズ",
      "mark": "",
-     "ai_win_prob": 0.0301,
+     "ai_win_prob": 0.1083,
      "value_pick": false
     },
     {
      "number": 14.0,
      "name": "ヒナアラレ",
      "mark": "",
-     "ai_win_prob": 0.004,
+     "ai_win_prob": 0.0056,
      "value_pick": false
     }
    ],
    "tickets": [
     {
-     "kind": "ワイド",
-     "combo": "8-13",
-     "ai_hit_prob": 0.0597
+     "kind": "複勝",
+     "combo": "11",
+     "ai_hit_prob": 0.2673
     },
     {
      "kind": "ワイド",
-     "combo": "11-13",
-     "ai_hit_prob": 0.0687
+     "combo": "6-15",
+     "ai_hit_prob": 0.059
+    },
+    {
+     "kind": "ワイド",
+     "combo": "6-13",
+     "ai_hit_prob": 0.0636
     },
     {
      "kind": "三連複",
-     "combo": "2-5-9",
-     "ai_hit_prob": 0.0083
+     "combo": "6-9-15",
+     "ai_hit_prob": 0.0098
     },
     {
      "kind": "三連複",
-     "combo": "2-6-13",
-     "ai_hit_prob": 0.0089
+     "combo": "6-9-11",
+     "ai_hit_prob": 0.0101
     }
    ]
   },
@@ -840,114 +865,124 @@
    "course": "京都",
    "no": 9,
    "name": "栂尾特別",
-   "start": "14:30",
+   "start": "14:31",
    "surface": "ダート",
    "distance": 1800,
    "field": 13,
-   "predicted_at": "2026-11-27 20:38",
+   "predicted_at": "2026-11-28 08:39",
    "horses": [
     {
      "number": 11.0,
      "name": "アートレスマインド",
      "mark": "◎",
-     "ai_win_prob": 0.2013,
+     "ai_win_prob": 0.1163,
      "value_pick": false
     },
     {
      "number": 12.0,
      "name": "レッドイステル",
      "mark": "○",
-     "ai_win_prob": 0.0447,
+     "ai_win_prob": 0.0794,
      "value_pick": false
     },
     {
      "number": 1.0,
      "name": "ロイスター",
      "mark": "▲",
-     "ai_win_prob": 0.1979,
+     "ai_win_prob": 0.2531,
      "value_pick": false
     },
     {
      "number": 13.0,
      "name": "ナイトスラッガー",
      "mark": "△",
-     "ai_win_prob": 0.1317,
+     "ai_win_prob": 0.101,
      "value_pick": false
     },
     {
      "number": 5.0,
      "name": "マハートマーベル",
      "mark": "△",
-     "ai_win_prob": 0.0265,
+     "ai_win_prob": 0.0484,
      "value_pick": false
     },
     {
      "number": 7.0,
      "name": "リメンバーヒム",
      "mark": "",
-     "ai_win_prob": 0.1507,
+     "ai_win_prob": 0.1311,
      "value_pick": false
     },
     {
      "number": 2.0,
      "name": "テイエムパイロット",
      "mark": "",
-     "ai_win_prob": 0.0553,
+     "ai_win_prob": 0.0717,
      "value_pick": false
     },
     {
      "number": 6.0,
      "name": "ジーニアスバローズ",
      "mark": "",
-     "ai_win_prob": 0.0669,
+     "ai_win_prob": 0.0901,
      "value_pick": false
     },
     {
      "number": 4.0,
      "name": "タイキインドラ",
      "mark": "",
-     "ai_win_prob": 0.0576,
+     "ai_win_prob": 0.0485,
      "value_pick": false
     },
     {
      "number": 3.0,
      "name": "ストロングエース",
      "mark": "",
-     "ai_win_prob": 0.0298,
+     "ai_win_prob": 0.0284,
      "value_pick": false
     },
     {
      "number": 10.0,
      "name": "クリノラピダス",
      "mark": "",
-     "ai_win_prob": 0.0143,
+     "ai_win_prob": 0.0109,
      "value_pick": false
     },
     {
      "number": 8.0,
      "name": "スカイドゥエラー",
      "mark": "",
-     "ai_win_prob": 0.015,
+     "ai_win_prob": 0.0137,
      "value_pick": false
     },
     {
      "number": 9.0,
      "name": "フォーワンセルフ",
      "mark": "",
-     "ai_win_prob": 0.0081,
+     "ai_win_prob": 0.0074,
      "value_pick": false
     }
    ],
    "tickets": [
     {
      "kind": "ワイド",
-     "combo": "4-7",
-     "ai_hit_prob": 0.0623
+     "combo": "1-4",
+     "ai_hit_prob": 0.0809
     },
     {
      "kind": "ワイド",
-     "combo": "1-4",
-     "ai_hit_prob": 0.0781
+     "combo": "1-2",
+     "ai_hit_prob": 0.1117
+    },
+    {
+     "kind": "三連複",
+     "combo": "1-4-7",
+     "ai_hit_prob": 0.0147
+    },
+    {
+     "kind": "三連複",
+     "combo": "1-2-13",
+     "ai_hit_prob": 0.0162
     }
    ]
   },
@@ -961,134 +996,139 @@
    "surface": "芝",
    "distance": 1400,
    "field": 15,
-   "predicted_at": "2026-11-27 20:38",
+   "predicted_at": "2026-11-28 08:39",
    "horses": [
     {
      "number": 15.0,
      "name": "アンダースコア",
      "mark": "◎",
-     "ai_win_prob": 0.1149,
+     "ai_win_prob": 0.1429,
      "value_pick": false
     },
     {
      "number": 3.0,
      "name": "サンタンカ",
      "mark": "○",
-     "ai_win_prob": 0.3528,
+     "ai_win_prob": 0.2036,
      "value_pick": false
     },
     {
      "number": 13.0,
      "name": "シャイフ",
      "mark": "▲",
-     "ai_win_prob": 0.0487,
+     "ai_win_prob": 0.069,
      "value_pick": false
     },
     {
      "number": 5.0,
      "name": "ラージギャラリー",
      "mark": "△",
-     "ai_win_prob": 0.042,
+     "ai_win_prob": 0.0689,
      "value_pick": false
     },
     {
      "number": 8.0,
      "name": "フライングブレード",
      "mark": "△",
-     "ai_win_prob": 0.0819,
+     "ai_win_prob": 0.0389,
      "value_pick": false
     },
     {
      "number": 11.0,
      "name": "セシリエプラージュ",
      "mark": "",
-     "ai_win_prob": 0.0624,
+     "ai_win_prob": 0.0613,
      "value_pick": false
     },
     {
      "number": 2.0,
      "name": "マッシャーブルム",
      "mark": "",
-     "ai_win_prob": 0.0117,
+     "ai_win_prob": 0.0294,
      "value_pick": false
     },
     {
      "number": 12.0,
      "name": "キタサンダムール",
      "mark": "",
-     "ai_win_prob": 0.0469,
+     "ai_win_prob": 0.0863,
      "value_pick": false
     },
     {
      "number": 4.0,
      "name": "セブンマジシャン",
      "mark": "",
-     "ai_win_prob": 0.0396,
+     "ai_win_prob": 0.0502,
      "value_pick": false
     },
     {
      "number": 14.0,
      "name": "トーホウディアス",
      "mark": "",
-     "ai_win_prob": 0.0145,
+     "ai_win_prob": 0.0218,
      "value_pick": false
     },
     {
      "number": 10.0,
      "name": "ミストレス",
      "mark": "",
-     "ai_win_prob": 0.0309,
+     "ai_win_prob": 0.0476,
      "value_pick": false
     },
     {
      "number": 1.0,
      "name": "コスモアディラート",
      "mark": "",
-     "ai_win_prob": 0.0325,
+     "ai_win_prob": 0.0433,
      "value_pick": false
     },
     {
      "number": 7.0,
      "name": "アイルシャイン",
      "mark": "",
-     "ai_win_prob": 0.0188,
+     "ai_win_prob": 0.0777,
      "value_pick": false
     },
     {
      "number": 6.0,
      "name": "サクセスアイ",
      "mark": "",
-     "ai_win_prob": 0.0278,
+     "ai_win_prob": 0.0324,
      "value_pick": false
     },
     {
      "number": 9.0,
      "name": "ウナギノボリ",
      "mark": "",
-     "ai_win_prob": 0.0746,
+     "ai_win_prob": 0.0267,
      "value_pick": false
     }
    ],
    "tickets": [
     {
-     "kind": "ワイド",
-     "combo": "3-4",
-     "ai_hit_prob": 0.0888
+     "kind": "複勝",
+     "combo": "10",
+     "ai_hit_prob": 0.1608
     },
     {
      "kind": "ワイド",
      "combo": "3-10",
-     "ai_hit_prob": 0.0724
+     "ai_hit_prob": 0.0597
+    },
+    {
+     "kind": "ワイド",
+     "combo": "3-5",
+     "ai_hit_prob": 0.0814
     },
     {
      "kind": "三連複",
-     "combo": "1-3-8",
-     "ai_hit_prob": 0.0096
+     "combo": "3-5-7",
+     "ai_hit_prob": 0.0085
     },
     {
      "kind": "三連複",
-     "combo": "3-8-13",
-     "ai_hit_prob": 0.0137
+     "combo": "3-10-15",
+     "ai_hit_prob": 0.0109
     }
    ]
   },
@@ -1101,107 +1141,100 @@
    "start": "15:40",
    "surface": "芝",
    "distance": 2000,
-   "field": 11,
-   "predicted_at": "2026-11-27 20:38",
+   "field": 10,
+   "predicted_at": "2026-11-28 08:39",
    "horses": [
-    {
-     "number": 9.0,
-     "name": "ネーロノワール",
-     "mark": "◎",
-     "ai_win_prob": 0.1554,
-     "value_pick": false
-    },
     {
      "number": 10.0,
      "name": "ドラゴンバルド",
-     "mark": "○",
-     "ai_win_prob": 0.1666,
+     "mark": "◎",
+     "ai_win_prob": 0.2195,
      "value_pick": false
     },
     {
      "number": 3.0,
      "name": "ショウナンバトレニ",
-     "mark": "▲",
-     "ai_win_prob": 0.0597,
+     "mark": "○",
+     "ai_win_prob": 0.1127,
      "value_pick": false
     },
     {
      "number": 2.0,
      "name": "シャローチャンプ",
-     "mark": "△",
-     "ai_win_prob": 0.0822,
+     "mark": "▲",
+     "ai_win_prob": 0.0796,
      "value_pick": false
     },
     {
      "number": 1.0,
      "name": "アーケントレイル",
      "mark": "△",
-     "ai_win_prob": 0.024,
+     "ai_win_prob": 0.0411,
+     "value_pick": false
+    },
+    {
+     "number": 6.0,
+     "name": "ゴールデンプロミス",
+     "mark": "△",
+     "ai_win_prob": 0.1167,
      "value_pick": false
     },
     {
      "number": 5.0,
      "name": "エトワールハマー",
      "mark": "",
-     "ai_win_prob": 0.1438,
-     "value_pick": false
-    },
-    {
-     "number": 6.0,
-     "name": "ゴールデンプロミス",
-     "mark": "",
-     "ai_win_prob": 0.0718,
+     "ai_win_prob": 0.1321,
      "value_pick": false
     },
     {
      "number": 8.0,
      "name": "ノヴァヴェローチェ",
      "mark": "",
-     "ai_win_prob": 0.2313,
-     "value_pick": false
-    },
-    {
-     "number": 4.0,
-     "name": "フェイマスジャズ",
-     "mark": "",
-     "ai_win_prob": 0.0118,
-     "value_pick": false
-    },
-    {
-     "number": 11.0,
-     "name": "サノノキセキ",
-     "mark": "",
-     "ai_win_prob": 0.0337,
+     "ai_win_prob": 0.2295,
      "value_pick": false
     },
     {
      "number": 7.0,
      "name": "ポルトブルー",
      "mark": "",
-     "ai_win_prob": 0.0198,
+     "ai_win_prob": 0.0226,
+     "value_pick": false
+    },
+    {
+     "number": 4.0,
+     "name": "フェイマスジャズ",
+     "mark": "",
+     "ai_win_prob": 0.0261,
+     "value_pick": false
+    },
+    {
+     "number": 11.0,
+     "name": "サノノキセキ",
+     "mark": "",
+     "ai_win_prob": 0.0202,
      "value_pick": false
     }
    ],
    "tickets": [
     {
      "kind": "ワイド",
-     "combo": "2-8",
-     "ai_hit_prob": 0.1244
+     "combo": "5-8",
+     "ai_hit_prob": 0.1892
     },
     {
      "kind": "ワイド",
-     "combo": "5-8",
-     "ai_hit_prob": 0.1953
+     "combo": "2-8",
+     "ai_hit_prob": 0.1256
+    },
+    {
+     "kind": "三連複",
+     "combo": "8-10-11",
+     "ai_hit_prob": 0.012
     },
     {
      "kind": "三連複",
      "combo": "2-5-8",
-     "ai_hit_prob": 0.0253
-    },
-    {
-     "kind": "三連複",
-     "combo": "5-8-9",
-     "ai_hit_prob": 0.0467
+     "ai_hit_prob": 0.0233
     }
    ]
   },
@@ -1215,155 +1248,145 @@
    "surface": "芝",
    "distance": 1200,
    "field": 18,
-   "predicted_at": "2026-11-27 20:38",
+   "predicted_at": "2026-11-28 08:39",
    "horses": [
     {
      "number": 13.0,
      "name": "フロムレイブン",
      "mark": "◎",
-     "ai_win_prob": 0.1238,
+     "ai_win_prob": 0.1272,
      "value_pick": false
     },
     {
      "number": 2.0,
      "name": "マウンテンバローズ",
      "mark": "○",
-     "ai_win_prob": 0.1721,
+     "ai_win_prob": 0.2199,
      "value_pick": false
     },
     {
      "number": 16.0,
      "name": "ラインピクシー",
      "mark": "▲",
-     "ai_win_prob": 0.1803,
+     "ai_win_prob": 0.0584,
      "value_pick": false
     },
     {
      "number": 10.0,
      "name": "ピアストイヤーズ",
      "mark": "△",
-     "ai_win_prob": 0.0586,
+     "ai_win_prob": 0.0655,
      "value_pick": false
     },
     {
      "number": 5.0,
      "name": "クイーンズデイ",
      "mark": "△",
-     "ai_win_prob": 0.0238,
+     "ai_win_prob": 0.0323,
      "value_pick": false
     },
     {
      "number": 6.0,
      "name": "ファイツオン",
      "mark": "",
-     "ai_win_prob": 0.0162,
+     "ai_win_prob": 0.0531,
      "value_pick": false
     },
     {
      "number": 3.0,
      "name": "ギフテッド",
      "mark": "",
-     "ai_win_prob": 0.0385,
+     "ai_win_prob": 0.0438,
      "value_pick": false
     },
     {
      "number": 7.0,
      "name": "マルカオペラ",
      "mark": "",
-     "ai_win_prob": 0.0286,
+     "ai_win_prob": 0.0242,
      "value_pick": false
     },
     {
      "number": 14.0,
      "name": "ラスティングスノー",
      "mark": "",
-     "ai_win_prob": 0.0308,
+     "ai_win_prob": 0.0338,
      "value_pick": false
     },
     {
      "number": 18.0,
      "name": "パールフロント",
      "mark": "",
-     "ai_win_prob": 0.0218,
+     "ai_win_prob": 0.0642,
      "value_pick": false
     },
     {
      "number": 1.0,
      "name": "セイプリーズ",
      "mark": "",
-     "ai_win_prob": 0.0293,
+     "ai_win_prob": 0.0159,
      "value_pick": false
     },
     {
      "number": 17.0,
      "name": "ブルボンクイーン",
      "mark": "",
-     "ai_win_prob": 0.0542,
+     "ai_win_prob": 0.034,
      "value_pick": false
     },
     {
      "number": 9.0,
      "name": "サンライズプルート",
      "mark": "",
-     "ai_win_prob": 0.0539,
+     "ai_win_prob": 0.0374,
      "value_pick": false
     },
     {
      "number": 12.0,
      "name": "ユメシバイ",
      "mark": "",
-     "ai_win_prob": 0.0291,
+     "ai_win_prob": 0.0334,
      "value_pick": false
     },
     {
      "number": 11.0,
      "name": "ピースフルナイト",
      "mark": "",
-     "ai_win_prob": 0.0415,
+     "ai_win_prob": 0.0313,
      "value_pick": true
     },
     {
      "number": 4.0,
      "name": "メイショウミリオレ",
      "mark": "",
-     "ai_win_prob": 0.0256,
+     "ai_win_prob": 0.0535,
      "value_pick": false
     },
     {
      "number": 8.0,
      "name": "スネーフリンガ",
      "mark": "",
-     "ai_win_prob": 0.0384,
+     "ai_win_prob": 0.042,
      "value_pick": false
     },
     {
      "number": 15.0,
      "name": "エルサトアナ",
      "mark": "",
-     "ai_win_prob": 0.0335,
+     "ai_win_prob": 0.0301,
      "value_pick": false
     }
    ],
    "tickets": [
     {
      "kind": "ワイド",
-     "combo": "10-16",
-     "ai_hit_prob": 0.062
+     "combo": "2-3",
+     "ai_hit_prob": 0.0562
     },
     {
      "kind": "ワイド",
-     "combo": "2-17",
-     "ai_hit_prob": 0.0559
-    },
-    {
-     "kind": "三連複",
-     "combo": "2-3-16",
-     "ai_hit_prob": 0.0091
-    },
-    {
-     "kind": "三連複",
-     "combo": "2-9-16",
-     "ai_hit_prob": 0.0122
+     "combo": "2-18",
+     "ai_hit_prob": 0.0774
     }
    ]
   },
@@ -1377,115 +1400,94 @@
    "surface": "ダート",
    "distance": 1600,
    "field": 12,
-   "predicted_at": "2026-11-27 20:38",
+   "predicted_at": "2026-11-28 08:39",
    "horses": [
     {
      "number": 6.0,
      "name": "レジームチェンジ",
      "mark": "◎",
-     "ai_win_prob": 0.1711,
+     "ai_win_prob": 0.1561,
      "value_pick": false
     },
     {
      "number": 12.0,
      "name": "ギルデッドグロス",
      "mark": "○",
-     "ai_win_prob": 0.2573,
+     "ai_win_prob": 0.2954,
      "value_pick": false
     },
     {
      "number": 3.0,
      "name": "エプリダルジャン",
      "mark": "▲",
-     "ai_win_prob": 0.1153,
+     "ai_win_prob": 0.1345,
      "value_pick": false
     },
     {
      "number": 10.0,
      "name": "ブルーサンタ",
      "mark": "△",
-     "ai_win_prob": 0.2454,
+     "ai_win_prob": 0.268,
      "value_pick": false
     },
     {
      "number": 5.0,
      "name": "ソラニワラエバ",
      "mark": "△",
-     "ai_win_prob": 0.0315,
+     "ai_win_prob": 0.0528,
      "value_pick": false
     },
     {
      "number": 7.0,
      "name": "パテアル",
      "mark": "",
-     "ai_win_prob": 0.0514,
+     "ai_win_prob": 0.0345,
      "value_pick": false
     },
     {
      "number": 1.0,
      "name": "ヤマトリンカーン",
      "mark": "",
-     "ai_win_prob": 0.0065,
+     "ai_win_prob": 0.0094,
      "value_pick": false
     },
     {
      "number": 8.0,
      "name": "クシャナーダ",
      "mark": "",
-     "ai_win_prob": 0.0388,
+     "ai_win_prob": 0.0112,
      "value_pick": false
     },
     {
      "number": 11.0,
      "name": "マイネルクロカータ",
      "mark": "",
-     "ai_win_prob": 0.023,
+     "ai_win_prob": 0.0046,
      "value_pick": false
     },
     {
      "number": 2.0,
      "name": "ノーブルターゲット",
      "mark": "",
-     "ai_win_prob": 0.0361,
+     "ai_win_prob": 0.0232,
      "value_pick": false
     },
     {
      "number": 4.0,
      "name": "ヒドラテソーロ",
      "mark": "",
-     "ai_win_prob": 0.0191,
+     "ai_win_prob": 0.0054,
      "value_pick": false
     },
     {
      "number": 9.0,
      "name": "フォルミナンテ",
      "mark": "",
-     "ai_win_prob": 0.0046,
+     "ai_win_prob": 0.005,
      "value_pick": false
     }
    ],
-   "tickets": [
-    {
-     "kind": "ワイド",
-     "combo": "6-8",
-     "ai_hit_prob": 0.0565
-    },
-    {
-     "kind": "ワイド",
-     "combo": "6-7",
-     "ai_hit_prob": 0.0715
-    },
-    {
-     "kind": "三連複",
-     "combo": "3-8-10",
-     "ai_hit_prob": 0.0116
-    },
-    {
-     "kind": "三連複",
-     "combo": "2-6-10",
-     "ai_hit_prob": 0.0163
-    }
-   ]
+   "tickets": []
   },
   {
    "id": "202605050703",
@@ -1497,150 +1499,145 @@
    "surface": "芝",
    "distance": 1800,
    "field": 18,
-   "predicted_at": "2026-11-27 20:38",
+   "predicted_at": "2026-11-28 08:39",
    "horses": [
     {
      "number": 14.0,
      "name": "フォンテキアーラ",
      "mark": "◎",
-     "ai_win_prob": 0.1769,
+     "ai_win_prob": 0.1175,
      "value_pick": false
     },
     {
      "number": 13.0,
      "name": "コールセレスト",
      "mark": "○",
-     "ai_win_prob": 0.3672,
+     "ai_win_prob": 0.1671,
      "value_pick": false
     },
     {
      "number": 12.0,
      "name": "ロジヴィジョン",
      "mark": "▲",
-     "ai_win_prob": 0.0229,
+     "ai_win_prob": 0.0497,
      "value_pick": false
     },
     {
      "number": 9.0,
      "name": "ドナリー",
      "mark": "△",
-     "ai_win_prob": 0.0431,
+     "ai_win_prob": 0.0958,
      "value_pick": false
     },
     {
      "number": 15.0,
      "name": "カーラベッリーナ",
      "mark": "△",
-     "ai_win_prob": 0.0452,
+     "ai_win_prob": 0.0607,
      "value_pick": false
     },
     {
      "number": 6.0,
      "name": "ウイニングレイ",
      "mark": "",
-     "ai_win_prob": 0.1199,
+     "ai_win_prob": 0.1941,
      "value_pick": false
     },
     {
      "number": 16.0,
      "name": "オーケーパートナー",
      "mark": "",
-     "ai_win_prob": 0.0466,
+     "ai_win_prob": 0.118,
      "value_pick": false
     },
     {
      "number": 10.0,
      "name": "ロックドダイアリー",
      "mark": "",
-     "ai_win_prob": 0.0259,
+     "ai_win_prob": 0.062,
      "value_pick": false
     },
     {
      "number": 3.0,
      "name": "ルーチェルナーレ",
      "mark": "",
-     "ai_win_prob": 0.0168,
+     "ai_win_prob": 0.0401,
      "value_pick": false
     },
     {
      "number": 11.0,
      "name": "ランブリングガール",
      "mark": "",
-     "ai_win_prob": 0.0302,
+     "ai_win_prob": 0.0167,
      "value_pick": false
     },
     {
      "number": 8.0,
      "name": "マルガリート",
      "mark": "",
-     "ai_win_prob": 0.0092,
+     "ai_win_prob": 0.0096,
      "value_pick": false
     },
     {
      "number": 18.0,
      "name": "ルビーアテナ",
      "mark": "",
-     "ai_win_prob": 0.0281,
+     "ai_win_prob": 0.0184,
      "value_pick": false
     },
     {
      "number": 4.0,
      "name": "マリノシークレット",
      "mark": "",
-     "ai_win_prob": 0.0047,
+     "ai_win_prob": 0.0085,
      "value_pick": false
     },
     {
      "number": 17.0,
      "name": "セイウンランウェイ",
      "mark": "",
-     "ai_win_prob": 0.0089,
+     "ai_win_prob": 0.0059,
      "value_pick": false
     },
     {
      "number": 7.0,
      "name": "ワンコール",
      "mark": "",
-     "ai_win_prob": 0.0288,
+     "ai_win_prob": 0.0128,
      "value_pick": false
     },
     {
      "number": 2.0,
      "name": "ファンタジーゲーム",
      "mark": "",
-     "ai_win_prob": 0.0103,
+     "ai_win_prob": 0.005,
      "value_pick": false
     },
     {
      "number": 1.0,
      "name": "ソフロニティス",
      "mark": "",
-     "ai_win_prob": 0.0046,
+     "ai_win_prob": 0.0041,
      "value_pick": false
     },
     {
      "number": 5.0,
      "name": "ダブルブロッサム",
      "mark": "",
-     "ai_win_prob": 0.0107,
+     "ai_win_prob": 0.0139,
      "value_pick": false
     }
    ],
    "tickets": [
     {
      "kind": "ワイド",
-     "combo": "13-14",
-     "ai_hit_prob": 0.3129
-    },
-    {
-     "kind": "ワイド",
-     "combo": "14-16",
-     "ai_hit_prob": 0.0639
+     "combo": "6-16",
+     "ai_hit_prob": 0.1273
     },
     {
      "kind": "三連複",
-     "combo": "13-14-16",
-     "ai_hit_prob": 0.0307
+     "combo": "3-6-13",
+     "ai_hit_prob": 0.0109
     }
    ]
   },
@@ -1654,89 +1651,99 @@
    "surface": "ダート",
    "distance": 1400,
    "field": 10,
-   "predicted_at": "2026-11-27 20:38",
+   "predicted_at": "2026-11-28 08:39",
    "horses": [
     {
      "number": 1.0,
      "name": "アイビーチャッカリ",
      "mark": "◎",
-     "ai_win_prob": 0.0522,
+     "ai_win_prob": 0.1368,
      "value_pick": false
     },
     {
      "number": 2.0,
      "name": "ゾディアカルライト",
      "mark": "○",
-     "ai_win_prob": 0.3618,
+     "ai_win_prob": 0.1593,
      "value_pick": false
     },
     {
      "number": 7.0,
      "name": "パルジャニア",
      "mark": "▲",
-     "ai_win_prob": 0.0652,
+     "ai_win_prob": 0.0258,
      "value_pick": false
     },
     {
      "number": 5.0,
      "name": "カルネアデス",
      "mark": "△",
-     "ai_win_prob": 0.0182,
+     "ai_win_prob": 0.0388,
      "value_pick": false
     },
     {
      "number": 3.0,
      "name": "レイワブライト",
      "mark": "△",
-     "ai_win_prob": 0.0497,
+     "ai_win_prob": 0.1106,
      "value_pick": false
     },
     {
      "number": 6.0,
      "name": "キャラメルハート",
      "mark": "",
-     "ai_win_prob": 0.0416,
+     "ai_win_prob": 0.0436,
      "value_pick": false
     },
     {
      "number": 8.0,
      "name": "レグルステソーロ",
      "mark": "",
-     "ai_win_prob": 0.2359,
+     "ai_win_prob": 0.352,
      "value_pick": false
     },
     {
      "number": 10.0,
      "name": "レムニスケート",
      "mark": "",
-     "ai_win_prob": 0.0303,
+     "ai_win_prob": 0.0323,
      "value_pick": false
     },
     {
      "number": 4.0,
      "name": "メイクユーハッピー",
      "mark": "",
-     "ai_win_prob": 0.1182,
+     "ai_win_prob": 0.0615,
      "value_pick": false
     },
     {
      "number": 9.0,
      "name": "カーテシー",
      "mark": "",
-     "ai_win_prob": 0.027,
+     "ai_win_prob": 0.0393,
      "value_pick": false
     }
    ],
    "tickets": [
     {
-     "kind": "三連複",
-     "combo": "2-7-8",
-     "ai_hit_prob": 0.0683
+     "kind": "ワイド",
+     "combo": "3-4",
+     "ai_hit_prob": 0.0598
+    },
+    {
+     "kind": "ワイド",
+     "combo": "2-8",
+     "ai_hit_prob": 0.309
     },
     {
      "kind": "三連複",
-     "combo": "2-3-4",
-     "ai_hit_prob": 0.0258
+     "combo": "3-8-10",
+     "ai_hit_prob": 0.0153
+    },
+    {
+     "kind": "三連複",
+     "combo": "4-8-10",
+     "ai_hit_prob": 0.0088
     }
    ]
   },
@@ -1750,113 +1757,118 @@
    "surface": "芝",
    "distance": 1400,
    "field": 12,
-   "predicted_at": "2026-11-27 20:38",
+   "predicted_at": "2026-11-28 08:39",
    "horses": [
     {
      "number": 1.0,
      "name": "ドライブライン",
      "mark": "◎",
-     "ai_win_prob": 0.1653,
+     "ai_win_prob": 0.1151,
      "value_pick": false
     },
     {
      "number": 5.0,
      "name": "ドゥミセック",
      "mark": "○",
-     "ai_win_prob": 0.1634,
+     "ai_win_prob": 0.087,
      "value_pick": false
     },
     {
      "number": 2.0,
      "name": "フロレゾンシチー",
      "mark": "▲",
-     "ai_win_prob": 0.0733,
+     "ai_win_prob": 0.2182,
      "value_pick": false
     },
     {
      "number": 8.0,
      "name": "アルテミスデフォレ",
      "mark": "△",
-     "ai_win_prob": 0.0425,
+     "ai_win_prob": 0.0977,
      "value_pick": false
     },
     {
      "number": 12.0,
      "name": "セリカ",
      "mark": "△",
-     "ai_win_prob": 0.1357,
+     "ai_win_prob": 0.0548,
      "value_pick": false
     },
     {
      "number": 11.0,
      "name": "ノーブルエース",
      "mark": "",
-     "ai_win_prob": 0.0514,
+     "ai_win_prob": 0.0264,
      "value_pick": false
     },
     {
      "number": 3.0,
      "name": "デカントラップ",
      "mark": "",
-     "ai_win_prob": 0.2156,
+     "ai_win_prob": 0.2637,
      "value_pick": false
     },
     {
      "number": 6.0,
      "name": "パパコレア",
      "mark": "",
-     "ai_win_prob": 0.0156,
+     "ai_win_prob": 0.03,
      "value_pick": false
     },
     {
      "number": 4.0,
      "name": "ハットキャッツアイ",
      "mark": "",
-     "ai_win_prob": 0.0306,
+     "ai_win_prob": 0.0202,
      "value_pick": false
     },
     {
      "number": 10.0,
      "name": "ウプウアウト",
      "mark": "",
-     "ai_win_prob": 0.0305,
+     "ai_win_prob": 0.0261,
      "value_pick": false
     },
     {
      "number": 9.0,
      "name": "フライトレディ",
      "mark": "",
-     "ai_win_prob": 0.0259,
+     "ai_win_prob": 0.0238,
      "value_pick": false
     },
     {
      "number": 7.0,
      "name": "チャリス",
      "mark": "",
-     "ai_win_prob": 0.0503,
+     "ai_win_prob": 0.0369,
      "value_pick": false
     }
    ],
    "tickets": [
     {
-     "kind": "ワイド",
-     "combo": "5-11",
-     "ai_hit_prob": 0.0608
+     "kind": "複勝",
+     "combo": "2",
+     "ai_hit_prob": 0.5426
     },
     {
      "kind": "ワイド",
-     "combo": "1-12",
-     "ai_hit_prob": 0.1375
+     "combo": "2-12",
+     "ai_hit_prob": 0.0855
+    },
+    {
+     "kind": "ワイド",
+     "combo": "3-10",
+     "ai_hit_prob": 0.0536
     },
     {
      "kind": "三連複",
-     "combo": "1-3-12",
-     "ai_hit_prob": 0.0412
+     "combo": "2-3-12",
+     "ai_hit_prob": 0.031
     },
     {
      "kind": "三連複",
-     "combo": "5-8-12",
-     "ai_hit_prob": 0.0086
+     "combo": "2-8-12",
+     "ai_hit_prob": 0.011
     }
    ]
   },
@@ -1870,75 +1882,85 @@
    "surface": "ダート",
    "distance": 1600,
    "field": 8,
-   "predicted_at": "2026-11-27 20:38",
+   "predicted_at": "2026-11-28 08:39",
    "horses": [
     {
      "number": 6.0,
      "name": "リアライズアビオン",
      "mark": "◎",
-     "ai_win_prob": 0.1692,
+     "ai_win_prob": 0.2439,
      "value_pick": false
     },
     {
      "number": 3.0,
      "name": "ナリティス",
      "mark": "○",
-     "ai_win_prob": 0.0595,
+     "ai_win_prob": 0.0686,
      "value_pick": false
     },
     {
      "number": 7.0,
      "name": "ファインハイト",
      "mark": "▲",
-     "ai_win_prob": 0.295,
+     "ai_win_prob": 0.1662,
      "value_pick": false
     },
     {
      "number": 5.0,
      "name": "フロッピーディスク",
      "mark": "△",
-     "ai_win_prob": 0.057,
+     "ai_win_prob": 0.048,
      "value_pick": false
     },
     {
      "number": 2.0,
      "name": "スムーズセイリング",
      "mark": "△",
-     "ai_win_prob": 0.1214,
+     "ai_win_prob": 0.2856,
      "value_pick": false
     },
     {
      "number": 1.0,
      "name": "ムーチョブロンコ",
      "mark": "",
-     "ai_win_prob": 0.0541,
+     "ai_win_prob": 0.0489,
      "value_pick": false
     },
     {
      "number": 8.0,
      "name": "サムフィールド",
      "mark": "",
-     "ai_win_prob": 0.19,
+     "ai_win_prob": 0.1007,
      "value_pick": false
     },
     {
      "number": 4.0,
      "name": "ラウンドアバウト",
      "mark": "",
-     "ai_win_prob": 0.0537,
+     "ai_win_prob": 0.0381,
      "value_pick": false
     }
    ],
    "tickets": [
     {
-     "kind": "三連複",
-     "combo": "4-6-7",
-     "ai_hit_prob": 0.0309
+     "kind": "ワイド",
+     "combo": "2-4",
+     "ai_hit_prob": 0.0916
+    },
+    {
+     "kind": "ワイド",
+     "combo": "4-6",
+     "ai_hit_prob": 0.0814
     },
     {
      "kind": "三連複",
-     "combo": "4-6-8",
-     "ai_hit_prob": 0.0185
+     "combo": "2-4-6",
+     "ai_hit_prob": 0.0338
+    },
+    {
+     "kind": "三連複",
+     "combo": "4-6-7",
+     "ai_hit_prob": 0.0181
     }
    ]
   },
@@ -1952,90 +1974,90 @@
    "surface": "ダート",
    "distance": 2100,
    "field": 12,
-   "predicted_at": "2026-11-27 20:38",
+   "predicted_at": "2026-11-28 08:39",
    "horses": [
     {
      "number": 12.0,
      "name": "グランドスウェル",
      "mark": "◎",
-     "ai_win_prob": 0.0715,
+     "ai_win_prob": 0.2078,
      "value_pick": false
     },
     {
      "number": 9.0,
      "name": "クアッドフォルツァ",
      "mark": "○",
-     "ai_win_prob": 0.0469,
+     "ai_win_prob": 0.1292,
      "value_pick": false
     },
     {
      "number": 3.0,
      "name": "ガウラディスコ",
      "mark": "▲",
-     "ai_win_prob": 0.7002,
+     "ai_win_prob": 0.2284,
      "value_pick": false
     },
     {
      "number": 8.0,
      "name": "パンキー",
      "mark": "△",
-     "ai_win_prob": 0.0205,
+     "ai_win_prob": 0.0457,
      "value_pick": false
     },
     {
      "number": 6.0,
      "name": "ジェネラスキング",
      "mark": "△",
-     "ai_win_prob": 0.0055,
+     "ai_win_prob": 0.0504,
      "value_pick": false
     },
     {
      "number": 7.0,
      "name": "ゴールドビリーヴ",
      "mark": "",
-     "ai_win_prob": 0.0166,
+     "ai_win_prob": 0.0502,
      "value_pick": false
     },
     {
      "number": 10.0,
      "name": "ペネトレイトゴー",
      "mark": "",
-     "ai_win_prob": 0.0334,
+     "ai_win_prob": 0.0434,
      "value_pick": false
     },
     {
      "number": 11.0,
      "name": "カットソロ",
      "mark": "",
-     "ai_win_prob": 0.0291,
+     "ai_win_prob": 0.0999,
      "value_pick": false
     },
     {
      "number": 1.0,
      "name": "エマージェンス",
      "mark": "",
-     "ai_win_prob": 0.0151,
+     "ai_win_prob": 0.0432,
      "value_pick": false
     },
     {
      "number": 5.0,
      "name": "アイルドゥレーヴェ",
      "mark": "",
-     "ai_win_prob": 0.0193,
+     "ai_win_prob": 0.0227,
      "value_pick": false
     },
     {
      "number": 2.0,
      "name": "タイセツナヒ",
      "mark": "",
-     "ai_win_prob": 0.0238,
+     "ai_win_prob": 0.0502,
      "value_pick": false
     },
     {
      "number": 4.0,
      "name": "ムーランブルー",
      "mark": "",
-     "ai_win_prob": 0.0182,
+     "ai_win_prob": 0.0289,
      "value_pick": false
     }
    ],
@@ -2043,22 +2065,22 @@
     {
      "kind": "ワイド",
      "combo": "3-11",
-     "ai_hit_prob": 0.1898
+     "ai_hit_prob": 0.138
     },
     {
      "kind": "ワイド",
-     "combo": "10-12",
-     "ai_hit_prob": 0.0586
+     "combo": "3-10",
+     "ai_hit_prob": 0.0694
     },
     {
      "kind": "三連複",
-     "combo": "2-3-12",
-     "ai_hit_prob": 0.0387
+     "combo": "3-5-12",
+     "ai_hit_prob": 0.0111
     },
     {
      "kind": "三連複",
-     "combo": "3-8-9",
-     "ai_hit_prob": 0.0231
+     "combo": "3-7-11",
+     "ai_hit_prob": 0.0105
     }
    ]
   },
@@ -2072,134 +2094,134 @@
    "surface": "芝",
    "distance": 1600,
    "field": 15,
-   "predicted_at": "2026-11-27 20:38",
+   "predicted_at": "2026-11-28 08:39",
    "horses": [
     {
      "number": 2.0,
      "name": "ミッキーダムール",
      "mark": "◎",
-     "ai_win_prob": 0.5624,
+     "ai_win_prob": 0.3318,
      "value_pick": false
     },
     {
      "number": 15.0,
      "name": "フィールドノート",
      "mark": "○",
-     "ai_win_prob": 0.0982,
+     "ai_win_prob": 0.1319,
      "value_pick": false
     },
     {
      "number": 3.0,
      "name": "タッセルノット",
      "mark": "▲",
-     "ai_win_prob": 0.0858,
+     "ai_win_prob": 0.1242,
      "value_pick": false
     },
     {
      "number": 7.0,
      "name": "エラルディーク",
      "mark": "△",
-     "ai_win_prob": 0.0393,
+     "ai_win_prob": 0.0937,
      "value_pick": false
     },
     {
      "number": 9.0,
      "name": "プリムツァール",
      "mark": "△",
-     "ai_win_prob": 0.0713,
+     "ai_win_prob": 0.0645,
      "value_pick": false
     },
     {
      "number": 10.0,
      "name": "コルテオソレイユ",
      "mark": "",
-     "ai_win_prob": 0.012,
+     "ai_win_prob": 0.1066,
      "value_pick": false
     },
     {
      "number": 14.0,
      "name": "カーラデマドレ",
      "mark": "",
-     "ai_win_prob": 0.0139,
+     "ai_win_prob": 0.0272,
      "value_pick": false
     },
     {
      "number": 12.0,
      "name": "マーゴットブロー",
      "mark": "",
-     "ai_win_prob": 0.0267,
+     "ai_win_prob": 0.0264,
      "value_pick": false
     },
     {
      "number": 1.0,
      "name": "シルバースペード",
      "mark": "",
-     "ai_win_prob": 0.0116,
+     "ai_win_prob": 0.0117,
      "value_pick": false
     },
     {
      "number": 8.0,
      "name": "コスモオピニオン",
      "mark": "",
-     "ai_win_prob": 0.0095,
+     "ai_win_prob": 0.0136,
      "value_pick": false
     },
     {
      "number": 6.0,
      "name": "ケイケイ",
      "mark": "",
-     "ai_win_prob": 0.0189,
+     "ai_win_prob": 0.0236,
      "value_pick": false
     },
     {
      "number": 4.0,
      "name": "シャイニースイフト",
      "mark": "",
-     "ai_win_prob": 0.0228,
+     "ai_win_prob": 0.0096,
      "value_pick": false
     },
     {
      "number": 5.0,
      "name": "ミーントゥビー",
      "mark": "",
-     "ai_win_prob": 0.0085,
+     "ai_win_prob": 0.0127,
      "value_pick": false
     },
     {
      "number": 13.0,
      "name": "エールトゥヘヴン",
      "mark": "",
-     "ai_win_prob": 0.0087,
+     "ai_win_prob": 0.0182,
      "value_pick": false
     },
     {
      "number": 11.0,
      "name": "ホークマン",
      "mark": "",
-     "ai_win_prob": 0.0105,
+     "ai_win_prob": 0.0043,
      "value_pick": false
     }
    ],
    "tickets": [
     {
      "kind": "ワイド",
-     "combo": "2-3",
-     "ai_hit_prob": 0.298
+     "combo": "2-12",
+     "ai_hit_prob": 0.0642
     },
     {
      "kind": "ワイド",
-     "combo": "2-8",
-     "ai_hit_prob": 0.0524
+     "combo": "2-14",
+     "ai_hit_prob": 0.0659
     },
     {
      "kind": "三連複",
-     "combo": "1-2-9",
-     "ai_hit_prob": 0.0097
+     "combo": "2-3-14",
+     "ai_hit_prob": 0.0122
     },
     {
      "kind": "三連複",
-     "combo": "1-2-3",
-     "ai_hit_prob": 0.0116
+     "combo": "2-10-14",
+     "ai_hit_prob": 0.0105
     }
    ]
   },
@@ -2213,127 +2235,132 @@
    "surface": "ダート",
    "distance": 2100,
    "field": 14,
-   "predicted_at": "2026-11-27 20:38",
+   "predicted_at": "2026-11-28 08:39",
    "horses": [
     {
      "number": 11.0,
      "name": "ウィロークリーク",
      "mark": "◎",
-     "ai_win_prob": 0.0444,
+     "ai_win_prob": 0.1156,
      "value_pick": false
     },
     {
      "number": 14.0,
      "name": "インナーパッション",
      "mark": "○",
-     "ai_win_prob": 0.0414,
+     "ai_win_prob": 0.2558,
      "value_pick": false
     },
     {
      "number": 5.0,
      "name": "ロングミックス",
      "mark": "▲",
-     "ai_win_prob": 0.3921,
+     "ai_win_prob": 0.1262,
      "value_pick": false
     },
     {
      "number": 4.0,
      "name": "ローズマイスター",
      "mark": "△",
-     "ai_win_prob": 0.0411,
+     "ai_win_prob": 0.0501,
      "value_pick": false
     },
     {
      "number": 3.0,
      "name": "ユウトザユウト",
      "mark": "△",
-     "ai_win_prob": 0.1161,
+     "ai_win_prob": 0.1197,
      "value_pick": false
     },
     {
      "number": 10.0,
      "name": "アトモス",
      "mark": "",
-     "ai_win_prob": 0.2665,
+     "ai_win_prob": 0.101,
      "value_pick": false
     },
     {
      "number": 13.0,
      "name": "マウントバーノン",
      "mark": "",
-     "ai_win_prob": 0.0044,
+     "ai_win_prob": 0.0256,
      "value_pick": false
     },
     {
      "number": 7.0,
      "name": "トゥーザムーン",
      "mark": "",
-     "ai_win_prob": 0.0173,
+     "ai_win_prob": 0.0516,
      "value_pick": false
     },
     {
      "number": 6.0,
      "name": "レッドリベルタ",
      "mark": "",
-     "ai_win_prob": 0.0198,
+     "ai_win_prob": 0.0703,
      "value_pick": false
     },
     {
      "number": 8.0,
      "name": "ジュンラトゥール",
      "mark": "",
-     "ai_win_prob": 0.0277,
+     "ai_win_prob": 0.0226,
      "value_pick": false
     },
     {
      "number": 2.0,
      "name": "エンマ",
      "mark": "",
-     "ai_win_prob": 0.0138,
+     "ai_win_prob": 0.0283,
      "value_pick": false
     },
     {
      "number": 9.0,
      "name": "ダブルメッセージ",
      "mark": "",
-     "ai_win_prob": 0.0047,
+     "ai_win_prob": 0.007,
      "value_pick": false
     },
     {
      "number": 12.0,
      "name": "リラゲイル",
      "mark": "",
-     "ai_win_prob": 0.0145,
+     "ai_win_prob": 0.0086,
      "value_pick": false
     },
     {
      "number": 1.0,
      "name": "モエレサワンミヤギ",
      "mark": "",
-     "ai_win_prob": 0.0106,
+     "ai_win_prob": 0.0176,
      "value_pick": false
     }
    ],
    "tickets": [
     {
-     "kind": "ワイド",
-     "combo": "5-6",
-     "ai_hit_prob": 0.0718
+     "kind": "複勝",
+     "combo": "14",
+     "ai_hit_prob": 0.574
     },
     {
      "kind": "ワイド",
-     "combo": "5-14",
-     "ai_hit_prob": 0.1306
+     "combo": "2-14",
+     "ai_hit_prob": 0.0517
+    },
+    {
+     "kind": "ワイド",
+     "combo": "5-10",
+     "ai_hit_prob": 0.084
     },
     {
      "kind": "三連複",
-     "combo": "3-4-5",
-     "ai_hit_prob": 0.0245
+     "combo": "5-7-14",
+     "ai_hit_prob": 0.0149
     },
     {
      "kind": "三連複",
-     "combo": "2-3-5",
-     "ai_hit_prob": 0.0097
+     "combo": "5-6-14",
+     "ai_hit_prob": 0.0197
     }
    ]
   },
@@ -2347,141 +2374,141 @@
    "surface": "ダート",
    "distance": 1400,
    "field": 16,
-   "predicted_at": "2026-11-27 20:38",
+   "predicted_at": "2026-11-28 08:39",
    "horses": [
     {
      "number": 6.0,
      "name": "マジッククッキー",
      "mark": "◎",
-     "ai_win_prob": 0.1878,
+     "ai_win_prob": 0.3802,
      "value_pick": false
     },
     {
      "number": 13.0,
      "name": "カルパ",
      "mark": "○",
-     "ai_win_prob": 0.3161,
+     "ai_win_prob": 0.096,
      "value_pick": false
     },
     {
      "number": 15.0,
      "name": "セギレエルビエント",
      "mark": "▲",
-     "ai_win_prob": 0.074,
+     "ai_win_prob": 0.0787,
      "value_pick": false
     },
     {
      "number": 4.0,
      "name": "サンマルノヴェル",
      "mark": "△",
-     "ai_win_prob": 0.0121,
+     "ai_win_prob": 0.0289,
      "value_pick": false
     },
     {
      "number": 10.0,
      "name": "バルダンツァ",
      "mark": "△",
-     "ai_win_prob": 0.019,
+     "ai_win_prob": 0.0241,
      "value_pick": false
     },
     {
      "number": 7.0,
      "name": "ジャンヌドゥレーヴ",
      "mark": "",
-     "ai_win_prob": 0.1488,
+     "ai_win_prob": 0.0731,
      "value_pick": false
     },
     {
      "number": 16.0,
      "name": "モーニングマジック",
      "mark": "",
-     "ai_win_prob": 0.0315,
+     "ai_win_prob": 0.045,
      "value_pick": false
     },
     {
      "number": 1.0,
      "name": "パフ",
      "mark": "",
-     "ai_win_prob": 0.0132,
+     "ai_win_prob": 0.0295,
      "value_pick": false
     },
     {
      "number": 5.0,
      "name": "メイショウツヨキ",
      "mark": "",
-     "ai_win_prob": 0.046,
+     "ai_win_prob": 0.0491,
      "value_pick": false
     },
     {
      "number": 11.0,
      "name": "アルデトップガン",
      "mark": "",
-     "ai_win_prob": 0.0333,
+     "ai_win_prob": 0.0846,
      "value_pick": false
     },
     {
      "number": 2.0,
      "name": "キョウエイカンセ",
      "mark": "",
-     "ai_win_prob": 0.0259,
+     "ai_win_prob": 0.0332,
      "value_pick": false
     },
     {
      "number": 9.0,
      "name": "レーウィン",
      "mark": "",
-     "ai_win_prob": 0.014,
+     "ai_win_prob": 0.0116,
      "value_pick": false
     },
     {
      "number": 12.0,
      "name": "サンドブラスト",
      "mark": "",
-     "ai_win_prob": 0.0101,
+     "ai_win_prob": 0.0132,
      "value_pick": false
     },
     {
      "number": 14.0,
      "name": "レッドラパルマ",
      "mark": "",
-     "ai_win_prob": 0.0326,
+     "ai_win_prob": 0.0352,
      "value_pick": false
     },
     {
      "number": 3.0,
      "name": "シゲルソロソロ",
      "mark": "",
-     "ai_win_prob": 0.0222,
+     "ai_win_prob": 0.0138,
      "value_pick": false
     },
     {
      "number": 8.0,
      "name": "アイファースキャン",
      "mark": "",
-     "ai_win_prob": 0.0133,
+     "ai_win_prob": 0.0037,
      "value_pick": false
     }
    ],
    "tickets": [
     {
      "kind": "ワイド",
-     "combo": "7-15",
-     "ai_hit_prob": 0.0792
+     "combo": "6-14",
+     "ai_hit_prob": 0.0871
     },
     {
      "kind": "ワイド",
-     "combo": "13-16",
-     "ai_hit_prob": 0.0706
+     "combo": "11-13",
+     "ai_hit_prob": 0.0616
     },
     {
      "kind": "三連複",
-     "combo": "6-9-13",
-     "ai_hit_prob": 0.0097
+     "combo": "1-6-7",
+     "ai_hit_prob": 0.009
     },
     {
      "kind": "三連複",
-     "combo": "5-13-15",
-     "ai_hit_prob": 0.0107
+     "combo": "6-13-14",
+     "ai_hit_prob": 0.0135
     }
    ]
   },
@@ -2495,118 +2522,118 @@
    "surface": "芝",
    "distance": 1600,
    "field": 18,
-   "predicted_at": "2026-11-27 20:38",
+   "predicted_at": "2026-11-28 08:39",
    "horses": [
     {
      "number": 15.0,
      "name": "ダノンセンチュリー",
      "mark": "◎",
-     "ai_win_prob": 0.1783,
+     "ai_win_prob": 0.1535,
      "value_pick": false
     },
     {
      "number": 11.0,
      "name": "ディアナザール",
      "mark": "○",
-     "ai_win_prob": 0.0515,
+     "ai_win_prob": 0.0874,
      "value_pick": false
     },
     {
      "number": 3.0,
      "name": "アドマイヤクワッズ",
      "mark": "▲",
-     "ai_win_prob": 0.1399,
+     "ai_win_prob": 0.1179,
      "value_pick": false
     },
     {
      "number": 4.0,
      "name": "マジックサンズ",
      "mark": "△",
-     "ai_win_prob": 0.2205,
+     "ai_win_prob": 0.1888,
      "value_pick": false
     },
     {
      "number": 16.0,
      "name": "カヴァレリッツォ",
      "mark": "△",
-     "ai_win_prob": 0.0577,
+     "ai_win_prob": 0.0798,
      "value_pick": false
     },
     {
      "number": 10.0,
      "name": "シュトラウス",
      "mark": "",
-     "ai_win_prob": 0.0675,
+     "ai_win_prob": 0.0647,
      "value_pick": false
     },
     {
      "number": 7.0,
      "name": "ウイントワイライト",
      "mark": "",
-     "ai_win_prob": 0.1364,
+     "ai_win_prob": 0.0528,
      "value_pick": false
     },
     {
      "number": 5.0,
      "name": "シャンパンカラー",
      "mark": "",
-     "ai_win_prob": 0.0398,
+     "ai_win_prob": 0.0389,
      "value_pick": false
     },
     {
      "number": 6.0,
      "name": "キョウエイブリッサ",
      "mark": "",
-     "ai_win_prob": 0.0119,
+     "ai_win_prob": 0.0251,
      "value_pick": false
     },
     {
      "number": 2.0,
      "name": "レッドシュヴェルト",
      "mark": "",
-     "ai_win_prob": 0.0279,
+     "ai_win_prob": 0.0446,
      "value_pick": false
     },
     {
      "number": 9.0,
      "name": "ファインライン",
      "mark": "",
-     "ai_win_prob": 0.0039,
+     "ai_win_prob": 0.0159,
      "value_pick": false
     },
     {
      "number": 17.0,
      "name": "ガロンヌ",
      "mark": "",
-     "ai_win_prob": 0.0141,
+     "ai_win_prob": 0.0358,
      "value_pick": false
     },
     {
      "number": 13.0,
      "name": "ブルーミンデザイン",
      "mark": "",
-     "ai_win_prob": 0.0042,
+     "ai_win_prob": 0.0136,
      "value_pick": false
     },
     {
      "number": 14.0,
      "name": "エンペラーズソード",
      "mark": "",
-     "ai_win_prob": 0.0157,
+     "ai_win_prob": 0.0379,
      "value_pick": false
     },
     {
      "number": 18.0,
      "name": "レディントン",
      "mark": "",
-     "ai_win_prob": 0.0053,
+     "ai_win_prob": 0.0094,
      "value_pick": false
     },
     {
      "number": 8.0,
      "name": "クルゼイロドスル",
      "mark": "",
-     "ai_win_prob": 0.0137,
+     "ai_win_prob": 0.0151,
      "value_pick": false
     },
     {
@@ -2620,30 +2647,15 @@
      "number": 1.0,
      "name": "シンフォーエバー",
      "mark": "",
-     "ai_win_prob": 0.008,
+     "ai_win_prob": 0.015,
      "value_pick": false
     }
    ],
    "tickets": [
     {
-     "kind": "ワイド",
-     "combo": "3-10",
-     "ai_hit_prob": 0.0643
-    },
-    {
-     "kind": "ワイド",
-     "combo": "7-15",
-     "ai_hit_prob": 0.1404
-    },
-    {
      "kind": "三連複",
-     "combo": "7-15-16",
-     "ai_hit_prob": 0.0117
-    },
-    {
-     "kind": "三連複",
-     "combo": "4-7-16",
-     "ai_hit_prob": 0.0147
+     "combo": "4-14-15",
+     "ai_hit_prob": 0.0087
     }
    ]
   },
@@ -2653,140 +2665,156 @@
    "course": "東京",
    "no": 12,
    "name": "3歳以上1勝クラス",
-   "start": "16:00",
+   "start": "16:01",
    "surface": "芝",
    "distance": 2400,
    "field": 18,
-   "predicted_at": "2026-11-27 20:38",
+   "predicted_at": "2026-11-28 08:39",
    "horses": [
     {
      "number": 14.0,
      "name": "ウップヘリーア",
      "mark": "◎",
-     "ai_win_prob": 0.0604,
+     "ai_win_prob": 0.1654,
      "value_pick": false
     },
     {
      "number": 10.0,
      "name": "エーデルゼーレ",
      "mark": "○",
-     "ai_win_prob": 0.1007,
+     "ai_win_prob": 0.184,
      "value_pick": false
     },
     {
      "number": 8.0,
      "name": "ヴォートセレスト",
      "mark": "▲",
-     "ai_win_prob": 0.2767,
+     "ai_win_prob": 0.1207,
      "value_pick": false
     },
     {
      "number": 11.0,
      "name": "ボンボンベイビー",
      "mark": "△",
-     "ai_win_prob": 0.06,
+     "ai_win_prob": 0.0606,
      "value_pick": false
     },
     {
      "number": 13.0,
      "name": "クレアノア",
      "mark": "△",
-     "ai_win_prob": 0.0397,
+     "ai_win_prob": 0.0249,
      "value_pick": false
     },
     {
      "number": 18.0,
      "name": "ディヒターリーベ",
      "mark": "",
-     "ai_win_prob": 0.0182,
+     "ai_win_prob": 0.0436,
      "value_pick": false
     },
     {
      "number": 2.0,
      "name": "ウルフマン",
      "mark": "",
-     "ai_win_prob": 0.0039,
+     "ai_win_prob": 0.0334,
      "value_pick": false
     },
     {
      "number": 15.0,
      "name": "ガローファノ",
      "mark": "",
-     "ai_win_prob": 0.0565,
+     "ai_win_prob": 0.0544,
      "value_pick": false
     },
     {
      "number": 4.0,
      "name": "マイネルアウルム",
      "mark": "",
-     "ai_win_prob": 0.0471,
+     "ai_win_prob": 0.0442,
      "value_pick": false
     },
     {
      "number": 16.0,
      "name": "ジワタネホ",
      "mark": "",
-     "ai_win_prob": 0.0461,
+     "ai_win_prob": 0.0824,
      "value_pick": false
     },
     {
      "number": 7.0,
      "name": "ピースフルマインド",
      "mark": "",
-     "ai_win_prob": 0.0196,
+     "ai_win_prob": 0.0223,
      "value_pick": false
     },
     {
      "number": 6.0,
      "name": "ビリングス",
      "mark": "",
-     "ai_win_prob": 0.0108,
+     "ai_win_prob": 0.0125,
      "value_pick": false
     },
     {
      "number": 17.0,
      "name": "エテルニータ",
      "mark": "",
-     "ai_win_prob": 0.0868,
+     "ai_win_prob": 0.0226,
      "value_pick": false
     },
     {
      "number": 3.0,
      "name": "ポッポノフェスタ",
      "mark": "",
-     "ai_win_prob": 0.0117,
+     "ai_win_prob": 0.0162,
      "value_pick": false
     },
     {
      "number": 1.0,
      "name": "レイナエヴィータ",
      "mark": "",
-     "ai_win_prob": 0.1368,
+     "ai_win_prob": 0.0153,
      "value_pick": false
     },
     {
      "number": 12.0,
      "name": "デリシュー",
      "mark": "",
-     "ai_win_prob": 0.016,
+     "ai_win_prob": 0.0095,
      "value_pick": false
     },
     {
      "number": 9.0,
      "name": "トラストモアリズム",
      "mark": "",
-     "ai_win_prob": 0.0052,
+     "ai_win_prob": 0.0111,
      "value_pick": false
     },
     {
      "number": 5.0,
      "name": "コレクテイニア",
      "mark": "",
-     "ai_win_prob": 0.0037,
+     "ai_win_prob": 0.0769,
      "value_pick": false
     }
    ],
-   "tickets": []
+   "tickets": [
+    {
+     "kind": "複勝",
+     "combo": "5",
+     "ai_hit_prob": 0.2339
+    },
+    {
+     "kind": "ワイド",
+     "combo": "5-8",
+     "ai_hit_prob": 0.0572
+    },
+    {
+     "kind": "ワイド",
+     "combo": "8-16",
+     "ai_hit_prob": 0.0606
+    }
+   ]
   }
  ]
 }
