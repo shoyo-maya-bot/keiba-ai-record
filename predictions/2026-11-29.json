@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28 08:39",
+ "generated": "2026-11-28 08:46",
  "races": [
   {
    "id": "202608050801",
@@ -11,7 +11,7 @@
    "surface": "ダート",
    "distance": 1800,
    "field": 12,
-   "predicted_at": "2026-11-28 08:39",
+   "predicted_at": "2026-11-28 08:46",
    "horses": [
     {
      "number": null,
@@ -110,7 +110,7 @@
    "surface": "芝",
    "distance": 1800,
    "field": 10,
-   "predicted_at": "2026-11-28 08:39",
+   "predicted_at": "2026-11-28 08:46",
    "horses": [
     {
      "number": null,
@@ -195,7 +195,7 @@
    "surface": "芝",
    "distance": 1200,
    "field": 13,
-   "predicted_at": "2026-11-28 08:39",
+   "predicted_at": "2026-11-28 08:46",
    "horses": [
     {
      "number": null,
@@ -301,7 +301,7 @@
    "surface": "ダート",
    "distance": 1400,
    "field": 14,
-   "predicted_at": "2026-11-28 08:39",
+   "predicted_at": "2026-11-28 08:46",
    "horses": [
     {
      "number": null,
@@ -414,7 +414,7 @@
    "surface": "芝",
    "distance": 2000,
    "field": 14,
-   "predicted_at": "2026-11-28 08:39",
+   "predicted_at": "2026-11-28 08:46",
    "horses": [
     {
      "number": null,
@@ -527,7 +527,7 @@
    "surface": "ダート",
    "distance": 1800,
    "field": 15,
-   "predicted_at": "2026-11-28 08:39",
+   "predicted_at": "2026-11-28 08:46",
    "horses": [
     {
      "number": null,
@@ -647,7 +647,7 @@
    "surface": "芝",
    "distance": 2200,
    "field": 13,
-   "predicted_at": "2026-11-28 08:39",
+   "predicted_at": "2026-11-28 08:46",
    "horses": [
     {
      "number": null,
@@ -753,7 +753,7 @@
    "surface": "芝",
    "distance": 1600,
    "field": 8,
-   "predicted_at": "2026-11-28 08:39",
+   "predicted_at": "2026-11-28 08:46",
    "horses": [
     {
      "number": null,
@@ -824,7 +824,7 @@
    "surface": "ダート",
    "distance": 1800,
    "field": 13,
-   "predicted_at": "2026-11-28 08:39",
+   "predicted_at": "2026-11-28 08:46",
    "horses": [
     {
      "number": null,
@@ -930,7 +930,7 @@
    "surface": "ダート",
    "distance": 1400,
    "field": 12,
-   "predicted_at": "2026-11-28 08:39",
+   "predicted_at": "2026-11-28 08:46",
    "horses": [
     {
      "number": null,
@@ -1029,7 +1029,7 @@
    "surface": "芝",
    "distance": 1200,
    "field": 18,
-   "predicted_at": "2026-11-28 08:39",
+   "predicted_at": "2026-11-28 08:46",
    "horses": [
     {
      "number": 7.0,
@@ -1191,7 +1191,7 @@
    "surface": "ダート",
    "distance": 1600,
    "field": 16,
-   "predicted_at": "2026-11-28 08:39",
+   "predicted_at": "2026-11-28 08:46",
    "horses": [
     {
      "number": null,
@@ -1318,7 +1318,7 @@
    "surface": "芝",
    "distance": 1600,
    "field": 15,
-   "predicted_at": "2026-11-28 08:39",
+   "predicted_at": "2026-11-28 08:46",
    "horses": [
     {
      "number": null,
@@ -1438,7 +1438,7 @@
    "surface": "ダート",
    "distance": 1400,
    "field": 13,
-   "predicted_at": "2026-11-28 08:39",
+   "predicted_at": "2026-11-28 08:46",
    "horses": [
     {
      "number": null,
@@ -1544,7 +1544,7 @@
    "surface": "芝",
    "distance": 1400,
    "field": 18,
-   "predicted_at": "2026-11-28 08:39",
+   "predicted_at": "2026-11-28 08:46",
    "horses": [
     {
      "number": null,
@@ -1685,7 +1685,7 @@
    "surface": "ダート",
    "distance": 1600,
    "field": 11,
-   "predicted_at": "2026-11-28 08:39",
+   "predicted_at": "2026-11-28 08:46",
    "horses": [
     {
      "number": null,
@@ -1777,7 +1777,7 @@
    "surface": "芝",
    "distance": 1600,
    "field": 11,
-   "predicted_at": "2026-11-28 08:39",
+   "predicted_at": "2026-11-28 08:46",
    "horses": [
     {
      "number": null,
@@ -1869,7 +1869,7 @@
    "surface": "ダート",
    "distance": 1400,
    "field": 16,
-   "predicted_at": "2026-11-28 08:39",
+   "predicted_at": "2026-11-28 08:46",
    "horses": [
     {
      "number": null,
@@ -1996,7 +1996,7 @@
    "surface": "芝",
    "distance": 2000,
    "field": 13,
-   "predicted_at": "2026-11-28 08:39",
+   "predicted_at": "2026-11-28 08:46",
    "horses": [
     {
      "number": null,
@@ -2102,7 +2102,7 @@
    "surface": "ダート",
    "distance": 1600,
    "field": 16,
-   "predicted_at": "2026-11-28 08:39",
+   "predicted_at": "2026-11-28 08:46",
    "horses": [
     {
      "number": null,
@@ -2229,7 +2229,7 @@
    "surface": "ダート",
    "distance": 1400,
    "field": 16,
-   "predicted_at": "2026-11-28 08:39",
+   "predicted_at": "2026-11-28 08:46",
    "horses": [
     {
      "number": null,
@@ -2356,7 +2356,7 @@
    "surface": "芝",
    "distance": 2000,
    "field": 13,
-   "predicted_at": "2026-11-28 08:39",
+   "predicted_at": "2026-11-28 08:46",
    "horses": [
     {
      "number": null,
@@ -2462,7 +2462,7 @@
    "surface": "芝",
    "distance": 2400,
    "field": 18,
-   "predicted_at": "2026-11-28 08:39",
+   "predicted_at": "2026-11-28 08:46",
    "horses": [
     {
      "number": 4.0,
