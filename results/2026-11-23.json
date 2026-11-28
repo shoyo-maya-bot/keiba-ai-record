@@ -544,6 +544,38 @@
    "mark": "▲",
    "value_pick": false,
    "finish": 9
+  },
+  {
+   "race": "東京12R",
+   "number": 1,
+   "horse": "オルグジェシダ",
+   "mark": "◎",
+   "value_pick": false,
+   "finish": 13
+  },
+  {
+   "race": "東京12R",
+   "number": 4,
+   "horse": "タイセイアストロ",
+   "mark": "○",
+   "value_pick": false,
+   "finish": 11
+  },
+  {
+   "race": "東京12R",
+   "number": 12,
+   "horse": "アドマイヤウルトラ",
+   "mark": "▲",
+   "value_pick": false,
+   "finish": 4
+  },
+  {
+   "race": "東京12R",
+   "number": 11,
+   "horse": "カリヨンアヴォン",
+   "mark": "",
+   "value_pick": true,
+   "finish": 18
   }
  ],
  "tickets": [
@@ -977,6 +1009,30 @@
    "race": "福島9R",
    "kind": "ワイド",
    "combo": "1-7",
+   "payout_per_100": 0
+  },
+  {
+   "race": "東京12R",
+   "kind": "ワイド",
+   "combo": "6-17",
+   "payout_per_100": 730
+  },
+  {
+   "race": "東京12R",
+   "kind": "ワイド",
+   "combo": "1-6",
+   "payout_per_100": 0
+  },
+  {
+   "race": "東京12R",
+   "kind": "三連複",
+   "combo": "2-4-6",
+   "payout_per_100": 0
+  },
+  {
+   "race": "東京12R",
+   "kind": "三連複",
+   "combo": "4-6-10",
    "payout_per_100": 0
   }
  ]
