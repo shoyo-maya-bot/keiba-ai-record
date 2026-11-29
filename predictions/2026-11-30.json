@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28 19:33",
+ "generated": "2026-11-29 09:32",
  "races": [
   {
    "id": "202605050901",
@@ -11,7 +11,7 @@
    "surface": "ダート",
    "distance": 1400,
    "field": 16,
-   "predicted_at": "2026-11-28 19:33",
+   "predicted_at": "2026-11-29 09:32",
    "horses": [
     {
      "number": null,
@@ -138,7 +138,7 @@
    "surface": "芝",
    "distance": 2000,
    "field": 16,
-   "predicted_at": "2026-11-28 19:33",
+   "predicted_at": "2026-11-29 09:32",
    "horses": [
     {
      "number": null,
@@ -256,133 +256,6 @@
    "tickets": []
   },
   {
-   "id": "202605050903",
-   "date": "2026-11-30",
-   "course": "東京",
-   "no": 3,
-   "name": "2歳未勝利",
-   "start": "10:50",
-   "surface": "ダート",
-   "distance": 1600,
-   "field": 16,
-   "predicted_at": "2026-11-28 19:33",
-   "horses": [
-    {
-     "number": null,
-     "name": "サトノフルーク",
-     "mark": "◎",
-     "ai_win_prob": 0.3314,
-     "value_pick": false
-    },
-    {
-     "number": null,
-     "name": "クリアストライク",
-     "mark": "○",
-     "ai_win_prob": 0.1393,
-     "value_pick": false
-    },
-    {
-     "number": null,
-     "name": "ポッドコーディア",
-     "mark": "▲",
-     "ai_win_prob": 0.1071,
-     "value_pick": false
-    },
-    {
-     "number": null,
-     "name": "ヴィラン",
-     "mark": "△",
-     "ai_win_prob": 0.0741,
-     "value_pick": false
-    },
-    {
-     "number": null,
-     "name": "アオイノリプー",
-     "mark": "△",
-     "ai_win_prob": 0.0664,
-     "value_pick": false
-    },
-    {
-     "number": null,
-     "name": "アイアムスグレモノ",
-     "mark": "",
-     "ai_win_prob": 0.0648,
-     "value_pick": false
-    },
-    {
-     "number": null,
-     "name": "シャインフォード",
-     "mark": "",
-     "ai_win_prob": 0.0627,
-     "value_pick": false
-    },
-    {
-     "number": null,
-     "name": "オメガダフネ",
-     "mark": "",
-     "ai_win_prob": 0.0349,
-     "value_pick": false
-    },
-    {
-     "number": null,
-     "name": "タイセイアドーレ",
-     "mark": "",
-     "ai_win_prob": 0.0232,
-     "value_pick": false
-    },
-    {
-     "number": null,
-     "name": "ハリケンライズ",
-     "mark": "",
-     "ai_win_prob": 0.0226,
-     "value_pick": false
-    },
-    {
-     "number": null,
-     "name": "ラマナス",
-     "mark": "",
-     "ai_win_prob": 0.0202,
-     "value_pick": false
-    },
-    {
-     "number": null,
-     "name": "エンドクレジット",
-     "mark": "",
-     "ai_win_prob": 0.0131,
-     "value_pick": false
-    },
-    {
-     "number": null,
-     "name": "ナムラダックス",
-     "mark": "",
-     "ai_win_prob": 0.0123,
-     "value_pick": false
-    },
-    {
-     "number": null,
-     "name": "メテオテソーロ",
-     "mark": "",
-     "ai_win_prob": 0.0117,
-     "value_pick": false
-    },
-    {
-     "number": null,
-     "name": "スノーキャップ",
-     "mark": "",
-     "ai_win_prob": 0.009,
-     "value_pick": false
-    },
-    {
-     "number": null,
-     "name": "オウケンマックス",
-     "mark": "",
-     "ai_win_prob": 0.0071,
-     "value_pick": false
-    }
-   ],
-   "tickets": []
-  },
-  {
    "id": "202605050905",
    "date": "2026-11-30",
    "course": "東京",
@@ -392,7 +265,7 @@
    "surface": "芝",
    "distance": 1800,
    "field": 17,
-   "predicted_at": "2026-11-28 19:33",
+   "predicted_at": "2026-11-29 09:32",
    "horses": [
     {
      "number": null,
@@ -526,7 +399,7 @@
    "surface": "ダート",
    "distance": 1400,
    "field": 11,
-   "predicted_at": "2026-11-28 19:33",
+   "predicted_at": "2026-11-29 09:32",
    "horses": [
     {
      "number": null,
@@ -618,7 +491,7 @@
    "surface": "ダート",
    "distance": 1600,
    "field": 16,
-   "predicted_at": "2026-11-28 19:33",
+   "predicted_at": "2026-11-29 09:32",
    "horses": [
     {
      "number": null,
@@ -745,7 +618,7 @@
    "surface": "ダート",
    "distance": 1400,
    "field": 16,
-   "predicted_at": "2026-11-28 19:33",
+   "predicted_at": "2026-11-29 09:32",
    "horses": [
     {
      "number": null,
@@ -863,112 +736,6 @@
    "tickets": []
   },
   {
-   "id": "202605050909",
-   "date": "2026-11-30",
-   "course": "東京",
-   "no": 9,
-   "name": "ベゴニア賞",
-   "start": "14:15",
-   "surface": "芝",
-   "distance": 1600,
-   "field": 13,
-   "predicted_at": "2026-11-28 19:33",
-   "horses": [
-    {
-     "number": null,
-     "name": "エクラドリオン",
-     "mark": "◎",
-     "ai_win_prob": 0.2573,
-     "value_pick": false
-    },
-    {
-     "number": null,
-     "name": "トルタパスカリーナ",
-     "mark": "○",
-     "ai_win_prob": 0.1655,
-     "value_pick": false
-    },
-    {
-     "number": null,
-     "name": "イッソス",
-     "mark": "▲",
-     "ai_win_prob": 0.1233,
-     "value_pick": false
-    },
-    {
-     "number": null,
-     "name": "アイムオンアロール",
-     "mark": "△",
-     "ai_win_prob": 0.1032,
-     "value_pick": false
-    },
-    {
-     "number": null,
-     "name": "アメリカンソウル",
-     "mark": "△",
-     "ai_win_prob": 0.0776,
-     "value_pick": false
-    },
-    {
-     "number": null,
-     "name": "ヴァンクライ",
-     "mark": "",
-     "ai_win_prob": 0.064,
-     "value_pick": false
-    },
-    {
-     "number": null,
-     "name": "ブレイクソロ",
-     "mark": "",
-     "ai_win_prob": 0.0547,
-     "value_pick": false
-    },
-    {
-     "number": null,
-     "name": "ベルウッドディープ",
-     "mark": "",
-     "ai_win_prob": 0.0494,
-     "value_pick": false
-    },
-    {
-     "number": null,
-     "name": "イデアブチャラティ",
-     "mark": "",
-     "ai_win_prob": 0.0363,
-     "value_pick": false
-    },
-    {
-     "number": null,
-     "name": "ステラトップガン",
-     "mark": "",
-     "ai_win_prob": 0.0219,
-     "value_pick": false
-    },
-    {
-     "number": null,
-     "name": "ハンサム",
-     "mark": "",
-     "ai_win_prob": 0.0194,
-     "value_pick": false
-    },
-    {
-     "number": null,
-     "name": "メモリーブック",
-     "mark": "",
-     "ai_win_prob": 0.0188,
-     "value_pick": false
-    },
-    {
-     "number": null,
-     "name": "モーモーゼロ",
-     "mark": "",
-     "ai_win_prob": 0.0088,
-     "value_pick": false
-    }
-   ],
-   "tickets": []
-  },
-  {
    "id": "202605050910",
    "date": "2026-11-30",
    "course": "東京",
@@ -978,7 +745,7 @@
    "surface": "ダート",
    "distance": 1600,
    "field": 15,
-   "predicted_at": "2026-11-28 19:33",
+   "predicted_at": "2026-11-29 09:32",
    "horses": [
     {
      "number": null,
@@ -1098,7 +865,7 @@
    "surface": "ダート",
    "distance": 1600,
    "field": 16,
-   "predicted_at": "2026-11-28 19:33",
+   "predicted_at": "2026-11-29 09:32",
    "horses": [
     {
      "number": null,
@@ -1225,7 +992,7 @@
    "surface": "芝",
    "distance": 1400,
    "field": 18,
-   "predicted_at": "2026-11-28 19:33",
+   "predicted_at": "2026-11-29 09:32",
    "horses": [
     {
      "number": null,
