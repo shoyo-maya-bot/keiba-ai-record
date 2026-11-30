@@ -576,6 +576,62 @@
    "mark": "○",
    "value_pick": false,
    "finish": 4
+  },
+  {
+   "race": "京都2R",
+   "number": 2,
+   "horse": "サウンドファイト",
+   "mark": "○",
+   "value_pick": false,
+   "finish": 6
+  },
+  {
+   "race": "京都2R",
+   "number": 6,
+   "horse": "ケーリュケイオン",
+   "mark": "▲",
+   "value_pick": false,
+   "finish": 9
+  },
+  {
+   "race": "京都2R",
+   "number": 4,
+   "horse": "エイシンジュゲム",
+   "mark": "◎",
+   "value_pick": false,
+   "finish": 3
+  },
+  {
+   "race": "京都3R",
+   "number": 2,
+   "horse": "ウインガウェイン",
+   "mark": "○",
+   "value_pick": false,
+   "finish": 6
+  },
+  {
+   "race": "京都3R",
+   "number": 11,
+   "horse": "メイショウオニクス",
+   "mark": "▲",
+   "value_pick": false,
+   "finish": 10
+  },
+  {
+   "race": "京都3R",
+   "number": 10,
+   "horse": "オタヴァ",
+   "mark": "○",
+   "value_pick": false,
+   "finish": 1
+  },
+  {
+   "race": "京都3R",
+   "number": 7,
+   "horse": "ソヴァジーヌ",
+   "mark": "◎",
+   "value_pick": false,
+   "finish": 12
   }
  ],
  "tickets": [

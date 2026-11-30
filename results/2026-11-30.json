@@ -1,0 +1,433 @@
+{
+ "date": "2026-11-30",
+ "picks": [
+  {
+   "race": "東京1R",
+   "number": 8,
+   "horse": "エコロブラン",
+   "mark": "◎",
+   "value_pick": false,
+   "finish": 3
+  },
+  {
+   "race": "東京1R",
+   "number": 11,
+   "horse": "ミーアキース",
+   "mark": "○",
+   "value_pick": false,
+   "finish": 1
+  },
+  {
+   "race": "東京1R",
+   "number": 14,
+   "horse": "クールランナー",
+   "mark": "▲",
+   "value_pick": false,
+   "finish": 2
+  },
+  {
+   "race": "東京2R",
+   "number": 8,
+   "horse": "テンポアニマート",
+   "mark": "◎",
+   "value_pick": false,
+   "finish": 5
+  },
+  {
+   "race": "東京2R",
+   "number": 3,
+   "horse": "ウィクフォード",
+   "mark": "○",
+   "value_pick": false,
+   "finish": 3
+  },
+  {
+   "race": "東京2R",
+   "number": 1,
+   "horse": "オルトゥス",
+   "mark": "▲",
+   "value_pick": false,
+   "finish": 1
+  },
+  {
+   "race": "東京3R",
+   "number": 8,
+   "horse": "サトノフルーク",
+   "mark": "◎",
+   "value_pick": false,
+   "finish": 1
+  },
+  {
+   "race": "東京3R",
+   "number": 9,
+   "horse": "クリアストライク",
+   "mark": "○",
+   "value_pick": false,
+   "finish": 14
+  },
+  {
+   "race": "東京3R",
+   "number": 10,
+   "horse": "ポッドコーディア",
+   "mark": "▲",
+   "value_pick": false,
+   "finish": 2
+  },
+  {
+   "race": "東京5R",
+   "number": 2,
+   "horse": "ブルーマーブル",
+   "mark": "◎",
+   "value_pick": false,
+   "finish": 2
+  },
+  {
+   "race": "東京5R",
+   "number": 6,
+   "horse": "アルコデラルーナ",
+   "mark": "○",
+   "value_pick": false,
+   "finish": 5
+  },
+  {
+   "race": "東京5R",
+   "number": 10,
+   "horse": "ブルーコメット",
+   "mark": "▲",
+   "value_pick": false,
+   "finish": 6
+  },
+  {
+   "race": "東京6R",
+   "number": 5,
+   "horse": "キャンディデイト",
+   "mark": "◎",
+   "value_pick": false,
+   "finish": 7
+  },
+  {
+   "race": "東京6R",
+   "number": 9,
+   "horse": "アルキラ",
+   "mark": "○",
+   "value_pick": false,
+   "finish": 11
+  },
+  {
+   "race": "東京6R",
+   "number": 2,
+   "horse": "ホウオウテンノージ",
+   "mark": "▲",
+   "value_pick": false,
+   "finish": 2
+  },
+  {
+   "race": "東京7R",
+   "number": 9,
+   "horse": "コッレヴェッキオ",
+   "mark": "◎",
+   "value_pick": false,
+   "finish": 10
+  },
+  {
+   "race": "東京7R",
+   "number": 5,
+   "horse": "ピースサイン",
+   "mark": "○",
+   "value_pick": false,
+   "finish": 8
+  },
+  {
+   "race": "東京7R",
+   "number": 14,
+   "horse": "ステラデルークス",
+   "mark": "▲",
+   "value_pick": false,
+   "finish": 1
+  },
+  {
+   "race": "東京8R",
+   "number": 16,
+   "horse": "モノポリオ",
+   "mark": "◎",
+   "value_pick": false,
+   "finish": 2
+  },
+  {
+   "race": "東京8R",
+   "number": 13,
+   "horse": "フルミネブル",
+   "mark": "○",
+   "value_pick": false,
+   "finish": 1
+  },
+  {
+   "race": "東京8R",
+   "number": 11,
+   "horse": "レイズレガシー",
+   "mark": "▲",
+   "value_pick": false,
+   "finish": 8
+  },
+  {
+   "race": "東京9R",
+   "number": 9,
+   "horse": "エクラドリオン",
+   "mark": "◎",
+   "value_pick": false,
+   "finish": 10
+  },
+  {
+   "race": "東京9R",
+   "number": 12,
+   "horse": "トルタパスカリーナ",
+   "mark": "○",
+   "value_pick": false,
+   "finish": 1
+  },
+  {
+   "race": "東京9R",
+   "number": 3,
+   "horse": "イッソス",
+   "mark": "▲",
+   "value_pick": false,
+   "finish": 4
+  },
+  {
+   "race": "東京11R",
+   "number": 4,
+   "horse": "ザーフィル",
+   "mark": "◎",
+   "value_pick": false,
+   "finish": 4
+  },
+  {
+   "race": "東京11R",
+   "number": 12,
+   "horse": "スマートスピア",
+   "mark": "○",
+   "value_pick": false,
+   "finish": 13
+  },
+  {
+   "race": "東京11R",
+   "number": 8,
+   "horse": "ヘリオトロープ",
+   "mark": "▲",
+   "value_pick": false,
+   "finish": 5
+  },
+  {
+   "race": "東京12R",
+   "number": 8,
+   "horse": "ペールノエル",
+   "mark": "◎",
+   "value_pick": false,
+   "finish": 2
+  },
+  {
+   "race": "東京12R",
+   "number": 3,
+   "horse": "ワディアルリヤハ",
+   "mark": "○",
+   "value_pick": false,
+   "finish": 1
+  },
+  {
+   "race": "東京12R",
+   "number": 2,
+   "horse": "ヤマニンアレシス",
+   "mark": "▲",
+   "value_pick": false,
+   "finish": 5
+  }
+ ],
+ "tickets": [
+  {
+   "race": "東京1R",
+   "kind": "三連複",
+   "combo": "6-8-14",
+   "payout_per_100": 0
+  },
+  {
+   "race": "東京1R",
+   "kind": "三連複",
+   "combo": "8-14-15",
+   "payout_per_100": 0
+  },
+  {
+   "race": "東京2R",
+   "kind": "ワイド",
+   "combo": "3-5",
+   "payout_per_100": 0
+  },
+  {
+   "race": "東京2R",
+   "kind": "ワイド",
+   "combo": "3-6",
+   "payout_per_100": 440
+  },
+  {
+   "race": "東京2R",
+   "kind": "三連複",
+   "combo": "3-6-16",
+   "payout_per_100": 0
+  },
+  {
+   "race": "東京2R",
+   "kind": "三連複",
+   "combo": "3-5-16",
+   "payout_per_100": 0
+  },
+  {
+   "race": "東京3R",
+   "kind": "ワイド",
+   "combo": "5-11",
+   "payout_per_100": 0
+  },
+  {
+   "race": "東京3R",
+   "kind": "ワイド",
+   "combo": "8-11",
+   "payout_per_100": 410
+  },
+  {
+   "race": "東京3R",
+   "kind": "三連複",
+   "combo": "5-8-11",
+   "payout_per_100": 0
+  },
+  {
+   "race": "東京3R",
+   "kind": "三連複",
+   "combo": "3-8-10",
+   "payout_per_100": 0
+  },
+  {
+   "race": "東京5R",
+   "kind": "ワイド",
+   "combo": "1-6",
+   "payout_per_100": 0
+  },
+  {
+   "race": "東京5R",
+   "kind": "三連複",
+   "combo": "1-6-12",
+   "payout_per_100": 0
+  },
+  {
+   "race": "東京6R",
+   "kind": "ワイド",
+   "combo": "7-11",
+   "payout_per_100": 0
+  },
+  {
+   "race": "東京6R",
+   "kind": "三連複",
+   "combo": "1-7-10",
+   "payout_per_100": 0
+  },
+  {
+   "race": "東京6R",
+   "kind": "三連複",
+   "combo": "2-10-11",
+   "payout_per_100": 0
+  },
+  {
+   "race": "東京7R",
+   "kind": "複勝",
+   "combo": "4",
+   "payout_per_100": 0
+  },
+  {
+   "race": "東京7R",
+   "kind": "ワイド",
+   "combo": "4-10",
+   "payout_per_100": 0
+  },
+  {
+   "race": "東京7R",
+   "kind": "ワイド",
+   "combo": "6-10",
+   "payout_per_100": 0
+  },
+  {
+   "race": "東京7R",
+   "kind": "三連複",
+   "combo": "3-4-14",
+   "payout_per_100": 0
+  },
+  {
+   "race": "東京7R",
+   "kind": "三連複",
+   "combo": "4-6-10",
+   "payout_per_100": 0
+  },
+  {
+   "race": "東京8R",
+   "kind": "ワイド",
+   "combo": "3-16",
+   "payout_per_100": 0
+  },
+  {
+   "race": "東京8R",
+   "kind": "ワイド",
+   "combo": "10-16",
+   "payout_per_100": 0
+  },
+  {
+   "race": "東京8R",
+   "kind": "三連複",
+   "combo": "4-9-16",
+   "payout_per_100": 0
+  },
+  {
+   "race": "東京8R",
+   "kind": "三連複",
+   "combo": "3-9-16",
+   "payout_per_100": 0
+  },
+  {
+   "race": "東京9R",
+   "kind": "ワイド",
+   "combo": "8-13",
+   "payout_per_100": 0
+  },
+  {
+   "race": "東京9R",
+   "kind": "ワイド",
+   "combo": "2-6",
+   "payout_per_100": 0
+  },
+  {
+   "race": "東京9R",
+   "kind": "三連複",
+   "combo": "2-10-13",
+   "payout_per_100": 0
+  },
+  {
+   "race": "東京9R",
+   "kind": "三連複",
+   "combo": "2-5-6",
+   "payout_per_100": 0
+  },
+  {
+   "race": "東京12R",
+   "kind": "複勝",
+   "combo": "17",
+   "payout_per_100": 0
+  },
+  {
+   "race": "東京12R",
+   "kind": "ワイド",
+   "combo": "3-17",
+   "payout_per_100": 0
+  },
+  {
+   "race": "東京12R",
+   "kind": "三連複",
+   "combo": "2-8-17",
+   "payout_per_100": 0
+  }
+ ]
+}
