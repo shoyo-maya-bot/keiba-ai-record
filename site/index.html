@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<title>競馬AI 予想と答え合わせ</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="wrap">
+  <p class="eyebrow">予想と答え合わせの記録</p>
+  <h1>競馬AI 予想と答え合わせ</h1>
+  <p class="lead">JRA の中央競馬を対象にした個人の予想AI（LightGBM）の成績です。2026-11-28 以降の予想は、各開催日の最初のレースより前にリポジトリへ push しています。それより前の分は、リポジトリを作った後にまとめて登録したもので、発走前に公開したものではありません。</p>
+  <p class="note">娯楽・研究目的の記録です。馬券の購入を勧めるものではありません。20歳未満の方は馬券を購入できません。</p>
+</header>
+
+<main class="wrap">
+  <section aria-labelledby="kpi1-title">
+    <h2 id="kpi1-title" class="group-title">発走前に公開した分</h2>
+    <div class="tiles" id="tiles-before"></div>
+  </section>
+  <section aria-labelledby="kpi2-title">
+    <h2 id="kpi2-title" class="group-title">全期間（後から登録した分を含む）</h2>
+    <div class="tiles muted-tiles" id="tiles-all"></div>
+    <p class="caption" id="period"></p>
+    <p class="caption" id="spread"></p>
+  </section>
+
+  <section class="card" aria-labelledby="c1-title">
+    <h2 id="c1-title">買い目の回収率（累計）</h2>
+    <p class="sub">100円ずつ買った場合の、払戻の合計 ÷ 購入額。100% を上回ればプラス。横軸は開催日の順（日数の間隔ではありません）。買い目の記録は 10/24 からです。灰色の帯は後から登録した期間です。</p>
+    <div class="chart" id="chart-roi"></div>
+  </section>
+
+  <section class="card" aria-labelledby="c2-title">
+    <h2 id="c2-title">◎（本命）の勝率</h2>
+    <p class="sub">開催日ごとの「◎が 1 着になったレース ÷ ◎を打ったレース」。塗りつぶしの棒は発走前に公開した日、斜線の棒は後から登録した日です。</p>
+    <div class="chart" id="chart-win"></div>
+  </section>
+
+  <section class="card" aria-labelledby="k-title">
+    <h2 id="k-title">買い目の種類ごと（全期間）</h2>
+    <p class="scroll-hint">表は横にスクロールできます →</p>
+    <div class="table-wrap" tabindex="0" aria-label="買い目の種類ごとの表（横にスクロールできます）"><table id="kinds"><thead><tr><th scope="col">種類</th><th scope="col" class="num">点数</th><th scope="col" class="num">的中</th><th scope="col" class="num">購入</th><th scope="col" class="num">払戻</th><th scope="col" class="num">回収率</th></tr></thead><tbody></tbody></table></div>
+  </section>
+
+  <section class="card" aria-labelledby="d-title">
+    <h2 id="d-title">開催日ごと</h2>
+    <p class="sub">「公開」は、その日の予想ファイルを最後に更新したコミットの時刻が、最初のレースの発走より前なら「発走前」、後なら「後から登録」です。</p>
+    <p class="scroll-hint">表は横にスクロールできます →</p>
+    <div class="table-wrap" tabindex="0" aria-label="開催日ごとの表（横にスクロールできます）"><table id="days"><thead><tr><th scope="col">日付</th><th scope="col">公開</th><th scope="col" class="num">◎ 勝ち / レース</th><th scope="col" class="num">◎ 3着以内</th><th scope="col" class="num">買い目 点数 / 的中</th><th scope="col" class="num">回収率</th><th scope="col" class="num">累計 回収率</th><th scope="col">予想ファイル SHA-256</th><th scope="col" class="num">最終更新 / 最初の発走</th></tr></thead><tbody></tbody></table></div>
+    <ul class="notes" id="notes"></ul>
+    <p class="caption" id="pending"></p>
+  </section>
+
+  <section class="card" aria-labelledby="v-title">
+    <h2 id="v-title">後から書き換えていないことの確かめ方</h2>
+    <ol class="steps">
+      <li>リポジトリを取得して <code>git log --format='%H %cI %s' -- predictions/日付.json</code> を実行し、<strong>いちばん上（最新）のコミットの時刻</strong>が、その日の最初のレースの発走時刻より前かを確かめます。</li>
+      <li>コミットの時刻はコミットした側が設定できる値なので、それだけでは証明になりません。GitHub が記録した push の時刻は、リポジトリの「Activity」画面（<code>/activity</code>）で確かめられます。</li>
+      <li><code>git show main:predictions/日付.json | sha256sum</code> の先頭 16 文字が、上の表の値と同じかを確かめます（改行コードの変換に左右されない方法です）。</li>
+    </ol>
+  </section>
+</main>
+
+<footer class="wrap">
+  <p id="generated"></p>
+  <p><a href="https://github.com/shoyo-maya-bot/keiba-ai-record">リポジトリ（予想と結果の JSON）</a> ・ 着順・払戻は JRA の公表値。◎の単勝の回収率は、確定オッズが結果のファイルに入っていないため、このページでは出していません（README に記載）。</p>
+</footer>
+<div class="tooltip" id="tip" aria-hidden="true" hidden></div>
+<script src="app.js"></script>
+</body>
+</html>
