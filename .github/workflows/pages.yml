@@ -11,7 +11,7 @@ permissions:
 
 concurrency:
   group: pages
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   build:
@@ -21,6 +21,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
+          fetch-depth: 0 # 公開の区分を、予想ファイルを最後に更新したコミットの時刻から決めるため
       - name: テスト
         run: python3 -m unittest scripts/test_build_site.py
       - name: data.json を作る
